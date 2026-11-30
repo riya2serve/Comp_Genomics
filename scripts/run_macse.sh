@@ -5,7 +5,7 @@
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=4gb
 #SBATCH --time=02:00:00
-#SBATCH --output/logs/macse_%j.log
+#SBATCH --output=logs/macse_%j.log
 
 #Step 3. codon-aware alignment of each gene with MACSE v2.07.
 #Cleanup so alignments can be read by HyPhy.
