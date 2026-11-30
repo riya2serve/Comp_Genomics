@@ -1,0 +1,9 @@
+#nexus
+begin sets; 
+   charset psaA = 1-2250;
+   charset psaB = 2251-4455;
+   charset psbA = 4456-5514;
+   charset psbB = 5515-7038;
+   charset psbC = 7039-8457;
+   charset psbD = 8458-9516;
+end;

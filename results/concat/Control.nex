@@ -1,0 +1,22 @@
+#nexus
+begin sets; 
+   charset rpl14 = 1-366;
+   charset rpl2 = 367-1203;
+   charset rpl20 = 1204-1596;
+   charset rpl22 = 1597-2133;
+   charset rpl23 = 2134-2412;
+   charset rpoA = 2413-3435;
+   charset rpoB = 3436-6678;
+   charset rpoC1 = 6679-8787;
+   charset rpoC2 = 8788-13098;
+   charset rps11 = 13099-13533;
+   charset rps12 = 13534-13944;
+   charset rps14 = 13945-14244;
+   charset rps18 = 14245-14607;
+   charset rps19 = 14608-14892;
+   charset rps2 = 14893-15606;
+   charset rps3 = 15607-16260;
+   charset rps4 = 16261-16863;
+   charset rps7 = 16864-17328;
+   charset rps8 = 17329-17739;
+end;
