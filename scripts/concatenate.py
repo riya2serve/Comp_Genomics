@@ -66,9 +66,7 @@ def concatenate(genes, aligned_dir, out_prefix):
         f.write("end;\n")
 
     total = position - 1
-    print(f"os.path.basename(out_prefix)}: {len(genes)} genes, "
-          f"{len(combined)} species, {total} bp ({total // 3} codons)")
-
+    print(f"{os.path.basename(out_prefix)}: {len(genes)} genes, {len(combined)} species, {total} bp ({total // 3} codons)")
 
 def main():
     table_file, aligned_dir, out_dir = sys.argv[1], sys.argv[2], sys.argv[3]
