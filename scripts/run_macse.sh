@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name = macse
+#SBATCH --job-name=macse
 #SBATCH --account=bot4935
 #SBATCH --qos=bot4935
 #SBATCH --cpus-per-task=4
