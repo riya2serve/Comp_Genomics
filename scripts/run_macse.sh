@@ -14,12 +14,12 @@
 module load macse/2.07
 MACSE="macse"
 
-IN = results/cds
-OUT = results/aligned
+IN=results/cds
+OUT=results/aligned
 mkdir -p $OUT
 
 for f in $IN/*.fasta; do
-	gene$(basename $f .fasta)
+	gene=$(basename $f .fasta)
 	echo "Aligning $gene"
 
 	#1. Codon alignment guided by protein translation
@@ -29,7 +29,7 @@ for f in $IN/*.fasta; do
 	    -out_AA $OUT/${gene}_raw_AA.fasta
 
 	#2. Clean for HyPhy: remove final stop codons; mask internal stops and frameshifts
-	$MACSE -prof exportAlignment -align $OUT/${gene}_raw_NT.fasta -gc_def 11 \
+	$MACSE -prog exportAlignment -align $OUT/${gene}_raw_NT.fasta -gc_def 11 \
 	    -codonForFinalStop --- \
 	    -codonForInternalStop NNN \
 	    -codonForInternalFS --- \
