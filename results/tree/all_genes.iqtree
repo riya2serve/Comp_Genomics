@@ -1,0 +1,350 @@
+IQ-TREE 2.4.0 built Jun  5 2025
+
+Partition file name: results/concat/all_genes.nex
+Input file name: results/concat/all_genes.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 318619
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 15 taxa with 52 partitions and 38997 total sites (0% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	15	366	68	47	277	277	rpl14
+   2	DNA	15	837	141	75	683	683	rpl2
+   3	DNA	15	393	104	49	288	288	rpl20
+   4	DNA	15	537	224	101	330	330	rpl22
+   5	DNA	15	279	21	2	253	253	rpl23
+   6	DNA	15	1023	232	153	726	726	rpoA
+   7	DNA	15	3243	414	409	2453	2453	rpoB
+   8	DNA	15	2109	333	250	1591	1591	rpoC1
+   9	DNA	15	4311	907	733	2866	2866	rpoC2
+  10	DNA	15	435	104	70	328	328	rps11
+  11	DNA	15	411	53	13	351	351	rps12
+  12	DNA	15	300	77	41	213	213	rps14
+  13	DNA	15	363	109	47	268	268	rps18
+  14	DNA	15	285	102	56	194	194	rps19
+  15	DNA	15	714	141	83	536	536	rps2
+  16	DNA	15	654	172	121	426	426	rps3
+  17	DNA	15	603	128	83	453	453	rps4
+  18	DNA	15	465	35	11	425	425	rps7
+  19	DNA	15	411	133	79	269	269	rps8
+  20	DNA	15	2250	221	194	1881	1881	psaA
+  21	DNA	15	2205	239	174	1824	1824	psaB
+  22	DNA	15	1059	144	123	865	865	psbA
+  23	DNA	15	1524	196	166	1236	1236	psbB
+  24	DNA	15	1419	171	129	1191	1191	psbC
+  25	DNA	15	1059	121	88	905	905	psbD
+  26	DNA	15	1539	254	200	1171	1171	atpA
+  27	DNA	15	1503	237	151	1182	1182	atpB
+  28	DNA	15	555	174	94	374	374	atpF
+  29	DNA	15	243	32	21	213	213	atpH
+  30	DNA	15	762	149	79	602	602	atpI
+  31	DNA	15	978	186	131	725	725	petA
+  32	DNA	15	645	91	55	541	541	petB
+  33	DNA	15	531	99	63	427	427	petD
+  34	DNA	15	111	26	12	87	87	petG
+  35	DNA	15	93	30	17	67	67	petL
+  36	DNA	15	87	18	6	73	73	petN
+  37	DNA	15	243	52	30	191	191	psaC
+  38	DNA	15	162	64	32	110	110	psaJ
+  39	DNA	15	249	50	27	202	202	psbE
+  40	DNA	15	117	18	8	101	101	psbF
+  41	DNA	15	237	60	35	177	177	psbH
+  42	DNA	15	108	25	12	85	85	psbI
+  43	DNA	15	120	24	10	100	100	psbJ
+  44	DNA	15	201	54	29	156	156	psbK
+  45	DNA	15	195	28	7	174	174	psbL
+  46	DNA	15	126	40	18	98	98	psbM
+  47	DNA	15	132	27	10	109	109	psbN
+  48	DNA	15	105	21	12	87	87	psbT
+  49	DNA	15	186	39	19	147	147	psbZ
+  50	DNA	15	1437	181	119	1201	1201	rbcL
+  51	DNA	15	510	81	41	426	426	ycf3
+  52	DNA	15	567	129	83	410	410	ycf4
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+G4:rpl14,K3Pu+F+G4:rpl2,K3Pu+F+G4:rpl20,TVM+F+G4:rpl22,K3Pu+F:rpl23,TVM+F+G4:rpoA,TVM+F+G4:rpoB,TVM+F+G4:rpoC1,TVM+F+G4:rpoC2,K3P+G4:rps11,K2P+G4:rps12,K3P+G4:rps14,K3Pu+F+G4:rps18,K3Pu+F+I:rps19,K3Pu+F+I:rps2,K3Pu+F+G4:rps3,K3Pu+F+G4:rps4,K3Pu+F:rps7,K3Pu+F+G4:rps8,TVM+F+G4:psaA,TVM+F+I:psaB,TIM+F+G4:psbA,TVM+F+G4:psbB,TVM+F+G4:psbC,K3Pu+F+G4:psbD,K3Pu+F+G4:atpA,K3Pu+F+G4:atpB,K3Pu+F+G4:atpF,K3P+I:atpH,TVM+F+G4:atpI,K3Pu+F+G4:petA,TVM+F+G4:petB,K3Pu+F+G4:petD,HKY+F:petG,TPM2u+F:petL,TPM3+I:petN,K3P+G4:psaC,HKY+F+I:psaJ,K3Pu+F+G4:psbE,K3P+I:psbF,HKY+F+G4:psbH,K2P+I:psbI,TPM3u+F:psbJ,TVM+F+I:psbK,HKY+F+I:psbL,HKY+F+G4:psbM,K2P+G4:psbN,TPM2+G4:psbT,K3Pu+F+G4:psbZ,TVM+F+G4:rbcL,K3Pu+F+G4:ycf3,TVM+F+G4:ycf4
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+G4          -1160.769    2339.538 +    0.723    2340.044 +        0    2374.662 + 2.01e-76
+   2  K3Pu+F+G4         -2477.162    4968.323 +    0.723    4968.458 +        0    5001.432 + 2.01e-76
+   3  K3Pu+F+G4         -1317.422    2648.845 +    0.723    2649.135 +        0    2676.661 + 2.01e-76
+   4  TVM+F+G4          -2285.568    4589.137 +    0.723    4589.479 +        0    4627.711 + 2.01e-76
+   5  K3Pu+F             -556.065    1124.130 +    0.723    1124.439 +        0    1145.917 + 2.01e-76
+   6  TVM+F+G4          -3766.337    7550.674 +    0.723    7550.852 +        0    7595.048 + 2.01e-76
+   7  TVM+F+G4         -10608.183   21234.367 +    0.723   21234.422 +        0   21289.125 + 2.01e-76
+   8  TVM+F+G4          -6842.637   13703.274 +    0.723   13703.360 +        0   13754.160 + 2.01e-76
+   9  TVM+F+G4         -17088.298   34194.596 +    0.723   34194.638 +        0   34251.916 + 2.01e-76
+  10  K3P+G4            -1495.835    2999.671 +    0.723    2999.764 +        0    3015.972 + 2.01e-76
+  11  K2P+G4            -1048.697    2103.394 +    0.723    2103.453 +        0    2115.449 + 2.01e-76
+  12  K3P+G4            -1065.908    2139.816 +    0.723    2139.951 +        0    2154.631 + 2.01e-76
+  13  K3Pu+F+G4         -1200.367    2414.734 +    0.723    2415.049 +        0    2441.995 + 2.01e-76
+  14  K3Pu+F+I          -1224.663    2463.326 +    0.723    2463.731 +        0    2488.894 + 2.01e-76
+  15  K3Pu+F+I          -2311.413    4636.827 +    0.723    4636.985 +        0    4668.823 + 2.01e-76
+  16  K3Pu+F+G4         -2625.766    5265.531 +    0.723    5265.705 +        0    5296.913 + 2.01e-76
+  17  K3Pu+F+G4         -2047.404    4108.809 +    0.723    4108.997 +        0    4139.622 + 2.01e-76
+  18  K3Pu+F             -932.377    1876.755 +    0.723    1876.938 +        0    1901.607 + 2.01e-76
+  19  K3Pu+F+G4         -1704.120    3422.241 +    0.723    3422.518 +        0    3450.371 + 2.01e-76
+  20  TVM+F+G4          -6147.764   12313.528 +    0.723   12313.608 +        0   12364.996 + 2.01e-76
+  21  TVM+F+I           -6120.715   12259.429 +    0.723   12259.511 +        0   12310.716 + 2.01e-76
+  22  TIM+F+G4          -3116.976    6249.953 +    0.723    6250.090 +        0    6289.674 + 2.01e-76
+  23  TVM+F+G4          -4485.224    8988.448 +    0.723    8988.567 +        0    9036.410 + 2.01e-76
+  24  TVM+F+G4          -3908.346    7834.691 +    0.723    7834.819 +        0    7882.011 + 2.01e-76
+  25  K3Pu+F+G4         -2708.114    5430.227 +    0.723    5430.334 +        0    5464.983 + 2.01e-76
+  26  K3Pu+F+G4         -5145.574   10305.148 +    0.723   10305.221 +        0   10342.520 + 2.01e-76
+  27  K3Pu+F+G4         -4543.270    9100.540 +    0.723    9100.615 +        0    9137.747 + 2.01e-76
+  28  K3Pu+F+G4         -2204.049    4422.098 +    0.723    4422.303 +        0    4452.331 + 2.01e-76
+  29  K3P+I              -605.910    1219.820 +    0.723    1219.988 +        0    1233.793 + 2.01e-76
+  30  TVM+F+G4          -2331.244    4680.489 +    0.723    4680.728 +        0    4722.212 + 2.01e-76
+  31  K3Pu+F+G4         -3367.027    6748.055 +    0.723    6748.170 +        0    6782.253 + 2.01e-76
+  32  TVM+F+G4          -1741.479    3500.959 +    0.723    3501.242 +        0    3541.182 + 2.01e-76
+  33  K3Pu+F+G4         -1607.669    3229.337 +    0.723    3229.551 +        0    3259.261 + 2.01e-76
+  34  HKY+F              -323.622     657.244 +    0.723     657.815 +        0     670.792 + 2.01e-76
+  35  TPM2u+F            -315.588     643.175 +    0.723     644.152 +        0     658.371 + 2.01e-76
+  36  TPM3+I             -249.916     507.832 +    0.723     508.320 +        0     517.696 + 2.01e-76
+  37  K3P+G4             -814.053    1636.106 +    0.723    1636.274 +        0    1650.079 + 2.01e-76
+  38  HKY+F+I            -693.985    1399.971 +    0.723    1400.513 +        0    1418.496 + 2.01e-76
+  39  K3Pu+F+G4          -699.242    1412.483 +    0.723    1412.948 +        0    1437.105 + 2.01e-76
+  40  K3P+I              -299.283     606.566 +    0.723     606.923 +        0     617.614 + 2.01e-76
+  41  HKY+F+G4           -807.049    1626.097 +    0.723    1626.463 +        0    1646.906 + 2.01e-76
+  42  K2P+I              -349.223     704.447 +    0.723     704.677 +        0     712.493 + 2.01e-76
+  43  TPM3u+F            -311.855     635.711 +    0.723     636.454 +        0     652.436 + 2.01e-76
+  44  TVM+F+I            -634.325    1286.649 +    0.723    1287.592 +        0    1316.379 + 2.01e-76
+  45  HKY+F+I            -415.319     842.638 +    0.723     843.085 +        0     862.276 + 2.01e-76
+  46  HKY+F+G4           -409.245     830.489 +    0.723     831.195 +        0     847.507 + 2.01e-76
+  47  K2P+G4             -371.833     749.667 +    0.723     749.854 +        0     758.315 + 2.01e-76
+  48  TPM2+G4            -296.120     600.239 +    0.723     600.639 +        0     610.855 + 2.01e-76
+  49  K3Pu+F+G4          -543.565    1101.129 +    0.723    1101.759 +        0    1123.710 + 2.01e-76
+  50  TVM+F+G4          -4037.669    8093.339 +    0.723    8093.465 +        0    8140.772 + 2.01e-76
+  51  K3Pu+F+G4         -1415.982    2845.964 +    0.723    2846.188 +        0    2875.605 + 2.01e-76
+  52  TVM+F+G4          -1993.581    4005.161 +    0.723    4005.485 +        0    4044.225 + 2.01e-76
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+G4       0.9254  TVM{7.50771,8.15638,0.486723,0.468501}+F{0.33388,0.164117,0.219672,0.282332}+G4{0.779756}
+   2  K3Pu+F+G4      0.8027  K3Pu{1.64901,0.301671}+F{0.33336,0.19192,0.250625,0.224095}+G4{0.173464}
+   3  K3Pu+F+G4      1.1503  K3Pu{2.23427,0.156174}+F{0.347606,0.152864,0.209014,0.290516}+G4{1.03397}
+   4  TVM+F+G4       2.1618  TVM{1.50605,2.6085,0.203504,0.915178}+F{0.399478,0.145924,0.176675,0.277923}+G4{1.24254}
+   5  K3Pu+F         0.2625  K3Pu{1.22711,0.154668}+F{0.355317,0.163919,0.212664,0.2681}
+   6  TVM+F+G4       1.3161  TVM{2.37582,4.18576,0.199574,0.788788}+F{0.361814,0.155281,0.182434,0.300471}+G4{0.58129}
+   7  TVM+F+G4       0.9947  TVM{1.59616,3.31808,0.165806,0.457527}+F{0.322573,0.158394,0.221296,0.297736}+G4{0.475424}
+   8  TVM+F+G4       0.9927  TVM{1.69462,3.12645,0.120115,0.474296}+F{0.323888,0.166276,0.204645,0.305192}+G4{0.600158}
+   9  TVM+F+G4       1.4942  TVM{1.42574,2.23157,0.191704,0.371619}+F{0.330834,0.16958,0.197384,0.302203}+G4{0.867994}
+  10  K3P+G4         1.2209  K3P{4.06807,0.394455}+FQ+G4{0.286591}
+  11  K2P+G4         0.6118  K2P{2.82211}+FQ+G4{0.26463}
+  12  K3P+G4         1.1069  K3P{2.08433,0.200968}+FQ+G4{0.805556}
+  13  K3Pu+F+G4      1.2528  K3Pu{2.71352,0.349709}+F{0.362104,0.177793,0.173297,0.286806}+G4{0.520051}
+  14  K3Pu+F+I       1.7769  K3Pu{1.43091,0.251488}+F{0.375124,0.179525,0.16815,0.277201}+I{0.556549}
+  15  K3Pu+F+I       0.9473  K3Pu{2.58916,0.250614}+F{0.320339,0.156026,0.225706,0.297928}+I{0.465893}
+  16  K3Pu+F+G4      1.4391  K3Pu{1.85356,0.174175}+F{0.402039,0.156371,0.172885,0.268705}+G4{1.09409}
+  17  K3Pu+F+G4      1.0299  K3Pu{2.78151,0.244481}+F{0.331009,0.194666,0.186808,0.287517}+G4{0.42849}
+  18  K3Pu+F         0.2508  K3Pu{1.44546,0.0481597}+F{0.360573,0.188961,0.208172,0.242294}
+  19  K3Pu+F+G4      1.5775  K3Pu{1.98828,0.183789}+F{0.377393,0.151485,0.19571,0.275413}+G4{0.74641}
+  20  TVM+F+G4       0.6723  TVM{1.17811,3.19774,0.0515793,0.443495}+F{0.254993,0.204444,0.221896,0.318667}+G4{0.17091}
+  21  TVM+F+I        0.7013  TVM{2.44586,4.90349,0.228542,0.514055}+F{0.254462,0.191286,0.215799,0.338454}+I{0.682423}
+  22  TIM+F+G4       0.9124  TIM{2.87491,0.072308,7.44917}+F{0.232043,0.196915,0.217123,0.353919}+G4{0.172748}
+  23  TVM+F+G4       0.8204  TVM{3.05519,5.22116,0.183334,0.608068}+F{0.244269,0.177515,0.251137,0.327078}+G4{0.214592}
+  24  TVM+F+G4       0.6810  TVM{2.11027,4.84295,0.0334932,0.369006}+F{0.235167,0.197088,0.242801,0.324945}+G4{0.143686}
+  25  K3Pu+F+G4      0.5854  K3Pu{3.74322,0.141461}+F{0.219012,0.20938,0.221907,0.349701}+G4{0.116582}
+  26  K3Pu+F+G4      1.0874  K3Pu{3.06596,0.189578}+F{0.30844,0.182361,0.219766,0.289432}+G4{0.293762}
+  27  K3Pu+F+G4      0.8384  K3Pu{3.07711,0.345205}+F{0.294539,0.190141,0.231639,0.28368}+G4{0.396683}
+  28  K3Pu+F+G4      1.4773  K3Pu{1.70319,0.259148}+F{0.351393,0.142058,0.211751,0.294798}+G4{0.781752}
+  29  K3P+I          0.5878  K3P{3.65056,0.0001}+FQ+I{0.823592}
+  30  TVM+F+G4       0.9057  TVM{1.88638,4.58437,0.0755794,0.723589}+F{0.26602,0.18855,0.18154,0.36389}+G4{0.330963}
+  31  K3Pu+F+G4      1.1316  K3Pu{2.62919,0.214373}+F{0.312686,0.181113,0.205363,0.300838}+G4{0.435163}
+  32  TVM+F+G4       0.6609  TVM{0.709024,3.6386,0.0001,0.845325}+F{0.248062,0.172506,0.223152,0.356279}+G4{0.177574}
+  33  K3Pu+F+G4      0.9677  K3Pu{3.21427,0.29032}+F{0.28964,0.185216,0.18604,0.339104}+G4{0.24739}
+  34  HKY+F          0.7211  HKY{7.28285}+F{0.240841,0.144745,0.216817,0.397598}
+  35  TPM2u+F        1.0583  TPM2u{0.215857,2.92788}+F{0.278136,0.156272,0.139785,0.425806}
+  36  TPM3+I         0.7164  TPM3{41.7154,100}+FQ+I{0.717985}
+  37  K3P+G4         1.1695  K3P{4.44988,0.155966}+FQ+G4{0.163688}
+  38  HKY+F+I        2.3873  HKY{3.49031}+F{0.240077,0.203252,0.194644,0.362028}+I{0.589461}
+  39  K3Pu+F+G4      0.7231  K3Pu{4.05799,0.0001}+F{0.272532,0.190745,0.205004,0.331719}+G4{0.33786}
+  40  K3P+I          0.5590  K3P{1.59921,0.0001}+FQ+I{0.764077}
+  41  HKY+F+G4       1.2601  HKY{4.36409}+F{0.287492,0.163327,0.202489,0.346691}+G4{0.399233}
+  42  K2P+I          1.0106  K2P{4.46976}+FQ+I{0.696514}
+  43  TPM3u+F        0.5730  TPM3u{16.4673,30.2885}+F{0.215,0.155556,0.226667,0.402778}
+  44  TVM+F+I        1.1017  TVM{3.37314,4.08659,0.0001,1.03235}+F{0.201007,0.191298,0.151744,0.455951}+I{0.581516}
+  45  HKY+F+I        0.8637  HKY{3.41442}+F{0.29118,0.189647,0.146442,0.372731}+I{0.795099}
+  46  HKY+F+G4       1.5754  HKY{2.727}+F{0.297181,0.181985,0.123775,0.397059}+G4{0.205173}
+  47  K2P+G4         0.6790  K2P{4.23302}+FQ+G4{0.308222}
+  48  TPM2+G4        0.6564  TPM2{10.2492,11.1054}+FQ+G4{0.211914}
+  49  K3Pu+F+G4      0.8181  K3Pu{3.68739,0.0461146}+F{0.208602,0.164158,0.177419,0.449821}+G4{0.461086}
+  50  TVM+F+G4       0.7343  TVM{1.38348,3.48956,0.062553,0.748071}+F{0.274513,0.193108,0.246178,0.286202}+G4{0.0972263}
+  51  K3Pu+F+G4      0.7317  K3Pu{3.2749,0.0736078}+F{0.336636,0.177302,0.210332,0.27573}+G4{0.121894}
+  52  TVM+F+G4       1.1588  TVM{2.5263,2.23977,0.142708,0.436198}+F{0.272304,0.151439,0.215096,0.361161}+G4{0.652386}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -124773.5708 (s.e. 655.5034)
+Unconstrained log-likelihood (without tree): -112904.2913
+Number of free parameters (#branches + #model parameters): 378
+Akaike information criterion (AIC) score: 250303.1416
+Corrected Akaike information criterion (AICc) score: 250310.5610
+Bayesian information criterion (BIC) score: 253543.0703
+
+Total tree length (sum of branch lengths): 0.3718
+Sum of internal branch lengths: 0.1237 (33.2668% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Vitis_vinifera' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+   +----------------Erythropalum_scandens
++--| (50)
+|  +-------Scorodocarpus_borneensis
+|
+|                                          +-----------Loranthus_europaeus
+|                                    +-----| (100)
+|                                    |     |      +----Moquiniella_rubra
+|                                    |     +------| (100)
+|                                    |            |   +---Scurrula_parasitica
+|                                    |            +---| (100)
+|                                    |                +----Taxillus_chinensis
+|                                 +--| (77)
+|                                 |  |              +---Psittacanthus_auriculatus
+|                                 |  |           +--| (100)
+|                                 |  |           |  +--Psittacanthus_schiedeanus
+|                                 |  |        +--| (100)
+|                                 |  |        |  +----Psittacanthus_rhynchanthus
+|                                 |  +--------| (100)
+|                                 |           |  +--Psittacanthus_palmeri
+|                                 |           +--| (100)
+|                                 |              +--Psittacanthus_sonorae
+|                           +-----| (100)
+|                           |     +-----Macrosolen_cochinchinensis
+|         +-----------------| (100)
+|         |                 +--------Nuytsia_floribunda
++---------| (100)
+|         +-----------------------------Schoepfia_jasminodora
+|
++-------------------Vitis_vinifera
+
+Tree in newick format:
+
+((Erythropalum_scandens:0.0308654827,Scorodocarpus_borneensis:0.0151840377)50:0.0010587186,(((((Loranthus_europaeus:0.0226379961,(Moquiniella_rubra:0.0096082905,(Scurrula_parasitica:0.0075863804,Taxillus_chinensis:0.0092047831)100:0.0075691329)100:0.0134640930)100:0.0118254248,(((Psittacanthus_auriculatus:0.0081071628,Psittacanthus_schiedeanus:0.0041761431)100:0.0006430437,Psittacanthus_rhynchanthus:0.0090157062)100:0.0045759494,(Psittacanthus_palmeri:0.0070067976,Psittacanthus_sonorae:0.0031494409)100:0.0027857529)100:0.0166001763)77:0.0005908946,Macrosolen_cochinchinensis:0.0123105169)100:0.0114787657,Nuytsia_floribunda:0.0178205616)100:0.0338970373,Schoepfia_jasminodora:0.0553953810)100:0.0191955949,Vitis_vinifera:0.0360429056);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -124773.570798
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+   +----------------Erythropalum_scandens
++--| (50)
+|  +-------Scorodocarpus_borneensis
+|
+|                                          +-----------Loranthus_europaeus
+|                                    +-----| (100)
+|                                    |     |      +----Moquiniella_rubra
+|                                    |     +------| (100)
+|                                    |            |   +---Scurrula_parasitica
+|                                    |            +---| (100)
+|                                    |                +----Taxillus_chinensis
+|                                 +--| (77)
+|                                 |  |              +---Psittacanthus_auriculatus
+|                                 |  |           +--| (100)
+|                                 |  |           |  +--Psittacanthus_schiedeanus
+|                                 |  |        +--| (100)
+|                                 |  |        |  +----Psittacanthus_rhynchanthus
+|                                 |  +--------| (100)
+|                                 |           |  +--Psittacanthus_palmeri
+|                                 |           +--| (100)
+|                                 |              +--Psittacanthus_sonorae
+|                           +-----| (100)
+|                           |     +-----Macrosolen_cochinchinensis
+|         +-----------------| (100)
+|         |                 +--------Nuytsia_floribunda
++---------| (100)
+|         +-----------------------------Schoepfia_jasminodora
+|
++-------------------Vitis_vinifera
+
+
+Consensus tree in newick format: 
+
+((Erythropalum_scandens:0.0308659301,Scorodocarpus_borneensis:0.0151835997)50:0.0010577661,(((((Loranthus_europaeus:0.0226381695,(Moquiniella_rubra:0.0096078479,(Scurrula_parasitica:0.0075863776,Taxillus_chinensis:0.0092046093)100:0.0075687068)100:0.0134634046)100:0.0118245143,(((Psittacanthus_auriculatus:0.0081070986,Psittacanthus_schiedeanus:0.0041761794)100:0.0006427734,Psittacanthus_rhynchanthus:0.0090160947)100:0.0045758986,(Psittacanthus_palmeri:0.0070070813,Psittacanthus_sonorae:0.0031488810)100:0.0027867377)100:0.0165999574)77:0.0005907104,Macrosolen_cochinchinensis:0.0123105848)100:0.0114789652,Nuytsia_floribunda:0.0178210328)100:0.0338966423,Schoepfia_jasminodora:0.0553944967)100:0.0191953924,Vitis_vinifera:0.0360422291);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/tree/all_genes.treefile -p results/tree/all_genes.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/concat/all_genes.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/concat/all_genes.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 15:58:47 2026
+Total CPU time used: 130.188219 seconds (0h:2m:10s)
+Total wall-clock time used: 36.73242607 seconds (0h:0m:36s)
+

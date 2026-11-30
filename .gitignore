@@ -17,3 +17,5 @@
 #Ignore GenBank sequences (specific use)
 data/*
 !data/.gitkeep
+__pycache__/
+logs/
