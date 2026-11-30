@@ -22,12 +22,12 @@ CATEGORY = {
         #Other retained photosynthesis genes
         "Other": [
             #small photosystem subunits
-            "psaC", "psaI", "psaJ", "psbE", "psbF", "psbH", "psbI", "psbJ", "psbK", "psbL", "psbM",
+            "psaC", "psaJ", "psbE", "psbF", "psbH", "psbI", "psbJ", "psbK", "psbL", "psbM",
             "psbN", "psbT", "psbZ",
             #cytochrome
             "petA", "petB", "petD", "petG", "petL", "petN",
             #ATP synthase
-            "atpA", "atpB", "atpE", "atpF", "atpH", "atpI",
+            "atpA", "atpB", "atpF", "atpH", "atpI",
             #rubisco
             "rbcL",
             #photosystem I assembly
@@ -37,11 +37,15 @@ CATEGORY = {
         #ribosomal proteins and RNA polymerase
         "Control": [
             "rps2", "rps3", "rps4", "rps7", "rps8", "rps11", "rps12", "rps14", "rps18", "rps19",
-            "rpl2", "rpl14", "rpl16", "rpl20", "rpl22", "rpl23", "rpoA", "rpoB", "rpoC1", "rpoC2",
+            "rpl2", "rpl14", "rpl20", "rpl22", "rpl23", "rpoA", "rpoB", "rpoC1", "rpoC2",
         ],
 
         #intact but excluded: mixed/unclear function; long and fast-evolving
-        "Excluded": ["accD", "ccsA", "cemA", "clpP", "ycf1", "ycf2",],
+        "Excluded": ["accD", "ccsA", "cemA", "clpP", "ycf1", "ycf2",
+            #pseudo/absent in some reference mistletoes:
+            #psaI (Loranthus), rpl16 (Loranthus, Scurrula, Taxillus),
+            #atpE (Scurrula; has not been annotated)
+            "psaI", "rpl16", "atpE"],
         #lost/pseuedogenized in Psittacanthus
         "NDH complex": [
             "ndhA", "ndhB", "ndhC", "ndhD", "ndhE", "ndhF", "ndhG", "ndhH", "ndhI", "ndhJ", "ndhK"],

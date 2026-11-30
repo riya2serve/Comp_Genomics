@@ -1,6 +1,5 @@
 category,gene,Psittacanthus auriculatus,Psittacanthus palmeri,Psittacanthus rhynchanthus,Psittacanthus schiedeanus,Psittacanthus sonorae,intact_in_all,use
 Control,rpl14,intact,intact,intact,intact,intact,yes,yes
-Control,rpl16,intact,intact,intact,intact,intact,yes,yes
 Control,rpl2,intact,intact,intact,intact,intact,yes,yes
 Control,rpl20,intact,intact,intact,intact,intact,yes,yes
 Control,rpl22,intact,intact,intact,intact,intact,yes,yes
@@ -26,15 +25,17 @@ Core,psbB,intact,intact,intact,intact,intact,yes,yes
 Core,psbC,intact,intact,intact,intact,intact,yes,yes
 Core,psbD,intact,intact,intact,intact,intact,yes,yes
 Excluded,accD,intact,intact,intact,intact,intact,yes,no
+Excluded,atpE,intact,intact,intact,intact,intact,yes,no
 Excluded,ccsA,intact,intact,intact,intact,intact,yes,no
 Excluded,cemA,intact,intact,intact,intact,intact,yes,no
 Excluded,clpP,intact,intact,intact,intact,intact,yes,no
+Excluded,psaI,intact,intact,intact,intact,intact,yes,no
+Excluded,rpl16,intact,intact,intact,intact,intact,yes,no
 Excluded,ycf1,intact,intact,intact,intact,intact,yes,no
 Excluded,ycf2,intact,intact,intact,intact,intact,yes,no
 NDH complex,ndhB,pseudo,pseudo,pseudo,pseudo,pseudo,no,no
 Other,atpA,intact,intact,intact,intact,intact,yes,yes
 Other,atpB,intact,intact,intact,intact,intact,yes,yes
-Other,atpE,intact,intact,intact,intact,intact,yes,yes
 Other,atpF,intact,intact,intact,intact,intact,yes,yes
 Other,atpH,intact,intact,intact,intact,intact,yes,yes
 Other,atpI,intact,intact,intact,intact,intact,yes,yes
@@ -45,7 +46,6 @@ Other,petG,intact,intact,intact,intact,intact,yes,yes
 Other,petL,intact,intact,intact,intact,intact,yes,yes
 Other,petN,intact,intact,intact,intact,intact,yes,yes
 Other,psaC,intact,intact,intact,intact,intact,yes,yes
-Other,psaI,intact,intact,intact,intact,intact,yes,yes
 Other,psaJ,intact,intact,intact,intact,intact,yes,yes
 Other,psbE,intact,intact,intact,intact,intact,yes,yes
 Other,psbF,intact,intact,intact,intact,intact,yes,yes

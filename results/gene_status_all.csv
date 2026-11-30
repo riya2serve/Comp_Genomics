@@ -1,6 +1,5 @@
-category,gene,Erythropalum scandens,Loranthus europaeus,Macrosolen cochinchinensis,Moquiniella rubra,Nicotiana tabacum,Nuytsia floribunda,Psittacanthus auriculatus,Psittacanthus palmeri,Psittacanthus rhynchanthus,Psittacanthus schiedeanus,Psittacanthus sonorae,Schoepfia jasminodora,Scurrula parasitica,Taxillus chinensis,Vitis vinifera,intact_in_all,use
+category,gene,Erythropalum scandens,Loranthus europaeus,Macrosolen cochinchinensis,Moquiniella rubra,Nuytsia floribunda,Psittacanthus auriculatus,Psittacanthus palmeri,Psittacanthus rhynchanthus,Psittacanthus schiedeanus,Psittacanthus sonorae,Schoepfia jasminodora,Scorodocarpus borneensis,Scurrula parasitica,Taxillus chinensis,Vitis vinifera,intact_in_all,use
 Control,rpl14,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
-Control,rpl16,intact,pseudo,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,pseudo,pseudo,intact,no,no
 Control,rpl2,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Control,rpl20,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Control,rpl22,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
@@ -26,25 +25,27 @@ Core,psbB,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,
 Core,psbC,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Core,psbD,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Excluded,accD,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,no
-Excluded,ccsA,intact,intact,intact,intact,absent,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,no,no
-Excluded,cemA,intact,intact,intact,intact,absent,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,no,no
-Excluded,clpP,intact,intact,intact,intact,absent,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,no,no
+Excluded,atpE,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,absent,intact,intact,no,no
+Excluded,ccsA,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,no
+Excluded,cemA,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,no
+Excluded,clpP,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,no
+Excluded,psaI,intact,pseudo,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,no,no
+Excluded,rpl16,intact,pseudo,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,pseudo,pseudo,intact,no,no
 Excluded,ycf1,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,absent,absent,intact,no,no
 Excluded,ycf2,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,no
-NDH complex,ndhA,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,pseudo,absent,absent,intact,no,no
-NDH complex,ndhB,intact,pseudo,absent,pseudo,intact,pseudo,pseudo,pseudo,pseudo,pseudo,pseudo,absent,absent,absent,intact,no,no
-NDH complex,ndhC,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,no,no
-NDH complex,ndhD,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,no,no
-NDH complex,ndhE,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,no,no
-NDH complex,ndhF,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,no,no
-NDH complex,ndhG,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,no,no
-NDH complex,ndhH,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,no,no
-NDH complex,ndhI,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,no,no
-NDH complex,ndhJ,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,no,no
-NDH complex,ndhK,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,no,no
+NDH complex,ndhA,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,pseudo,intact,absent,absent,intact,no,no
+NDH complex,ndhB,intact,pseudo,absent,pseudo,pseudo,pseudo,pseudo,pseudo,pseudo,pseudo,absent,intact,absent,absent,intact,no,no
+NDH complex,ndhC,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
+NDH complex,ndhD,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
+NDH complex,ndhE,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
+NDH complex,ndhF,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
+NDH complex,ndhG,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
+NDH complex,ndhH,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
+NDH complex,ndhI,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
+NDH complex,ndhJ,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
+NDH complex,ndhK,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
 Other,atpA,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,atpB,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
-Other,atpE,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,absent,intact,intact,no,no
 Other,atpF,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,atpH,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,atpI,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
@@ -53,9 +54,8 @@ Other,petB,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact
 Other,petD,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,petG,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,petL,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
-Other,petN,intact,intact,intact,intact,absent,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,no,no
+Other,petN,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,psaC,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
-Other,psaI,intact,pseudo,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,no,no
 Other,psaJ,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,psbE,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,psbF,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
@@ -67,26 +67,17 @@ Other,psbL,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact
 Other,psbM,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,psbN,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,psbT,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
-Other,psbZ,intact,intact,intact,intact,absent,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,no,no
+Other,psbZ,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,rbcL,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,ycf3,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
 Other,ycf4,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,yes,yes
-Unassigned,clpP1,absent,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,no,no
-Unassigned,infA,intact,pseudo,absent,intact,absent,intact,intact,pseudo,intact,intact,absent,intact,absent,absent,intact,no,no
-Unassigned,matK,intact,intact,intact,intact,intact,intact,intact,intact,intact,intact,pseudo,intact,intact,intact,intact,no,no
-Unassigned,ndhB',absent,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,no,no
-Unassigned,orf42,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,absent,absent,absent,no,no
-Unassigned,orf56,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,pseudo,absent,absent,absent,no,no
-Unassigned,rpl32,intact,absent,absent,absent,intact,intact,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
-Unassigned,rpl33,intact,pseudo,intact,intact,intact,intact,pseudo,pseudo,intact,pseudo,pseudo,intact,intact,intact,intact,no,no
-Unassigned,rpl36,intact,intact,intact,intact,intact,intact,pseudo,absent,pseudo,absent,absent,intact,intact,intact,intact,no,no
-Unassigned,rps12',absent,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,no,no
-Unassigned,rps15,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
-Unassigned,rps16,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,intact,absent,absent,intact,no,no
-Unassigned,ycf10,absent,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,no,no
-Unassigned,ycf15,absent,pseudo,absent,pseudo,intact,pseudo,absent,intact,absent,absent,intact,pseudo,pseudo,pseudo,absent,no,no
-Unassigned,ycf15',absent,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,no,no
-Unassigned,ycf2',absent,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,no,no
-Unassigned,ycf5,absent,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,no,no
-Unassigned,ycf6,absent,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,no,no
-Unassigned,ycf9,absent,absent,absent,absent,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,no,no
+Unassigned,infA,intact,pseudo,absent,intact,intact,intact,pseudo,intact,intact,absent,intact,intact,absent,absent,intact,no,no
+Unassigned,matK,intact,intact,intact,intact,intact,intact,intact,intact,intact,pseudo,intact,intact,intact,intact,intact,no,no
+Unassigned,orf42,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,intact,absent,absent,absent,no,no
+Unassigned,orf56,absent,absent,absent,absent,absent,absent,absent,absent,absent,absent,pseudo,intact,absent,absent,absent,no,no
+Unassigned,rpl32,intact,absent,absent,absent,intact,absent,absent,absent,absent,absent,intact,intact,absent,absent,intact,no,no
+Unassigned,rpl33,intact,pseudo,intact,intact,intact,pseudo,pseudo,intact,pseudo,pseudo,intact,intact,intact,intact,intact,no,no
+Unassigned,rpl36,intact,intact,intact,intact,intact,pseudo,absent,pseudo,absent,absent,intact,intact,intact,intact,intact,no,no
+Unassigned,rps15,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,intact,absent,absent,intact,no,no
+Unassigned,rps16,intact,absent,absent,absent,absent,absent,absent,absent,absent,absent,intact,intact,absent,absent,intact,no,no
+Unassigned,ycf15,absent,pseudo,absent,pseudo,pseudo,absent,intact,absent,absent,intact,pseudo,intact,pseudo,pseudo,absent,no,no
