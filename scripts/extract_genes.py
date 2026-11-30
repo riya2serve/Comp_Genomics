@@ -43,13 +43,13 @@ def cut(location, genome):
     location = location.replace("<", "").replace(">", "") #partial markers
 
     if location.startswith("complement(") and location.endswith(")"):
-        inner - location[len("complement("):-1]
-        return reverse_complement(cut_location(inner, genome))
+        inner = location[len("complement("):-1]
+        return reverse_complement(cut(inner, genome))
 
     if location.startswith("join(") and location.endswith(")"):
         inner = location[len("join("):-1]
         pieces = split_top_level(inner)
-        return "".join(cut_location(p, genome) for p in pieces)
+        return "".join(cut(p, genome) for p in pieces)
 
     start, end = location.split("..")
     return genome[int(start) - 1:int(end)]
@@ -58,7 +58,7 @@ def split_top_level(text):
     """
     Split 'a..b,complement(c..d),e..f' on commas that are not inside().
     """
-    pieces, depth, current [], 0, ""
+    pieces, depth, current = [], 0, ""
     for char in text:
         if char == "(":
             depth += 1
@@ -89,7 +89,7 @@ def read_genbank(path):
     section = "header"
 
     def save_feature():
-        if feature_type == "CDS" and gene name is not None:
+        if feature_type == "CDS" and gene_name is not None:
             cds_list.append((gene_name, location, is_pseudo, codon_start))
 
     for line in open(path):
@@ -107,7 +107,7 @@ def read_genbank(path):
 
         if section == "features":
             #New feature: column 6 (index 5) is not a space
-            if len(line)> 5 and line[5] != "":
+            if len(line)> 5 and line[5] != " ":
                 save_feature()
                 feature_type = line[5:21].strip()
                 location = line[21:].strip()
@@ -120,15 +120,14 @@ def read_genbank(path):
                 if text.startswith("/"):
                     seen_qualifier = True
                     if text.startswith("/gene="):
-                        gene_name = text.spli("=")[1].strip('"')
+                        gene_name = text.split("=")[1].strip('"')
                         gene_name = name_fix.get(gene_name, gene_name)
                     elif text.startswith("/pseudo"):
                         is_pseudo = True
                     elif text.startswith("/codon_start="):
                         codon_start = int(text.split("=")[1])
-                    elif not seen_qualifier:
-                        #long locations wrap onto next line
-                        location += text
+                elif not seen_qualifier:  #long locations wrap onto next line
+                    location += text
 
         elif section == "sequence":
             #lines look like...
@@ -211,7 +210,7 @@ def main():
             f"({min(counts)}-{max(counts)} sequences each)")
 
 
-if __name__ = "__main__":
+if __name__ == "__main__":
     main()
 
 
