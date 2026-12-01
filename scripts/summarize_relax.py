@@ -41,7 +41,7 @@ def main():
         data = json.load(open(path))
 
         test = data["test results"]
-        k = test["relaxation or itensification parameter"]
+        k = test["relaxation or intensification parameter"]
         lrt = test["LRT"]
         p = test["p-value"]
         p_adj = min(1.0, p * n_tests)
@@ -62,8 +62,8 @@ def main():
             "p": f"{p:.4g}",
             "p_bonferroni": f"{p_adj:.4g}",
             "result": result,
-            "omega_test": omega_classes(alt, "Test"),
-            "omega_reference": omega_classes(alt, "Reference"),
+            "omega_test": omega(alt, "Test"),
+            "omega_reference": omega(alt, "Reference"),
         })
 
     with open(out_file, "w", newline="") as f:
