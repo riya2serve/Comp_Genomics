@@ -1,0 +1,452 @@
+{
+ "analysis":0,
+ "branch attributes":{
+   "0":{
+     "Erythropalum_scandens":{
+       "MG94xREV with separate rates for branch sets":0.01989375290542615,
+       "Nucleotide GTR":0.01821226220077993,
+       "RELAX alternative":0.01993177418440787,
+       "RELAX null":0.01993328812976525,
+       "original name":"Erythropalum_scandens"
+      },
+     "Loranthus_europaeus":{
+       "MG94xREV with separate rates for branch sets":0.01249706096111458,
+       "Nucleotide GTR":0.01172261586768439,
+       "RELAX alternative":0.01279498234822514,
+       "RELAX null":0.0127867079206228,
+       "original name":"Loranthus_europaeus"
+      },
+     "Macrosolen_cochinchinensis":{
+       "MG94xREV with separate rates for branch sets":0.003096329130868879,
+       "Nucleotide GTR":0.003085028537857065,
+       "RELAX alternative":0.003118858337374707,
+       "RELAX null":0.003120379063168431,
+       "original name":"Macrosolen_cochinchinensis"
+      },
+     "Moquiniella_rubra":{
+       "MG94xREV with separate rates for branch sets":0.002290934524647422,
+       "Nucleotide GTR":0.002221743852424818,
+       "RELAX alternative":0.002265564253903868,
+       "RELAX null":0.002265824156344486,
+       "original name":"Moquiniella_rubra"
+      },
+     "Node1":{
+       "MG94xREV with separate rates for branch sets":0.0005738064803875411,
+       "Nucleotide GTR":0.00117195957266475,
+       "RELAX alternative":0.0005347903104859423,
+       "RELAX null":0.0005346676083953625
+      },
+     "Node10":{
+       "MG94xREV with separate rates for branch sets":0.01208766399385471,
+       "Nucleotide GTR":0.01105316203062164,
+       "RELAX alternative":0.01184793797568262,
+       "RELAX null":0.01186213681134819
+      },
+     "Node12":{
+       "MG94xREV with separate rates for branch sets":0.003705424624809917,
+       "Nucleotide GTR":0.00354977635761697,
+       "RELAX alternative":0.003677552841687419,
+       "RELAX null":0.003677931985216606
+      },
+     "Node15":{
+       "MG94xREV with separate rates for branch sets":0.01950958773982757,
+       "Nucleotide GTR":0.0185031671579307,
+       "RELAX alternative":0.01958847161383299,
+       "RELAX null":0.01957512376820622
+      },
+     "Node16":{
+       "MG94xREV with separate rates for branch sets":0.003788064905893222,
+       "Nucleotide GTR":0.003537142885862382,
+       "RELAX alternative":0.003785495727434767,
+       "RELAX null":0.003785349483692064
+      },
+     "Node17":{
+       "MG94xREV with separate rates for branch sets":0.0007026592278700314,
+       "Nucleotide GTR":0.0007221385355989991,
+       "RELAX alternative":0.000705325210663722,
+       "RELAX null":0.0007052649657345259
+      },
+     "Node21":{
+       "MG94xREV with separate rates for branch sets":0.004517311695798552,
+       "Nucleotide GTR":0.004315204688683567,
+       "RELAX alternative":0.004516689242083243,
+       "RELAX null":0.004516605413551733
+      },
+     "Node4":{
+       "MG94xREV with separate rates for branch sets":0.01690936309118816,
+       "Nucleotide GTR":0.01516472644773095,
+       "RELAX alternative":0.01828144972770883,
+       "RELAX null":0.01828209482227233
+      },
+     "Node5":{
+       "MG94xREV with separate rates for branch sets":0.01924860540683463,
+       "Nucleotide GTR":0.01705081098837592,
+       "RELAX alternative":0.01956026773138084,
+       "RELAX null":0.01957000254867421
+      },
+     "Node6":{
+       "MG94xREV with separate rates for branch sets":0.008456668629125438,
+       "Nucleotide GTR":0.00786457029779658,
+       "RELAX alternative":0.008570774019845712,
+       "RELAX null":0.008574976168711612
+      },
+     "Node7":{
+       "MG94xREV with separate rates for branch sets":0.002854263157601018,
+       "Nucleotide GTR":0.002656823169494675,
+       "RELAX alternative":0.002766574722174627,
+       "RELAX null":0.002764657533687083
+      },
+     "Node8":{
+       "MG94xREV with separate rates for branch sets":0.007263835441455668,
+       "Nucleotide GTR":0.006638903793871215,
+       "RELAX alternative":0.007485700083440018,
+       "RELAX null":0.007486322802479682
+      },
+     "Nuytsia_floribunda":{
+       "MG94xREV with separate rates for branch sets":0.0219874930509272,
+       "Nucleotide GTR":0.0205418453292006,
+       "RELAX alternative":0.02329414130518018,
+       "RELAX null":0.02327643110797088,
+       "original name":"Nuytsia_floribunda"
+      },
+     "Psittacanthus_auriculatus":{
+       "MG94xREV with separate rates for branch sets":0.006111370339173951,
+       "Nucleotide GTR":0.005703794468974555,
+       "RELAX alternative":0.006111823432123189,
+       "RELAX null":0.006110369213608541,
+       "original name":"Psittacanthus_auriculatus"
+      },
+     "Psittacanthus_palmeri":{
+       "MG94xREV with separate rates for branch sets":0.006034821981118336,
+       "Nucleotide GTR":0.005702414956486723,
+       "RELAX alternative":0.006035926044189548,
+       "RELAX null":0.00603694524784888,
+       "original name":"Psittacanthus_palmeri"
+      },
+     "Psittacanthus_rhynchanthus":{
+       "MG94xREV with separate rates for branch sets":0.009121344984899799,
+       "Nucleotide GTR":0.008568367243962368,
+       "RELAX alternative":0.009138506506927539,
+       "RELAX null":0.009134677605914115,
+       "original name":"Psittacanthus_rhynchanthus"
+      },
+     "Psittacanthus_schiedeanus":{
+       "MG94xREV with separate rates for branch sets":0.005262253622380197,
+       "Nucleotide GTR":0.004965754577485226,
+       "RELAX alternative":0.005259967500422631,
+       "RELAX null":0.005259951961058121,
+       "original name":"Psittacanthus_schiedeanus"
+      },
+     "Psittacanthus_sonorae":{
+       "MG94xREV with separate rates for branch sets":0.001482503228178403,
+       "Nucleotide GTR":0.00141634322741998,
+       "RELAX alternative":0.001483600487265891,
+       "RELAX null":0.001483086028837467,
+       "original name":"Psittacanthus_sonorae"
+      },
+     "Schoepfia_jasminodora":{
+       "MG94xREV with separate rates for branch sets":0.02748183203460019,
+       "Nucleotide GTR":0.02498962890347055,
+       "RELAX alternative":0.02818439898165208,
+       "RELAX null":0.02818408043492652,
+       "original name":"Schoepfia_jasminodora"
+      },
+     "Scorodocarpus_borneensis":{
+       "MG94xREV with separate rates for branch sets":0.01256401578653996,
+       "Nucleotide GTR":0.01176627686005341,
+       "RELAX alternative":0.01257452453963112,
+       "RELAX null":0.01258227714605981,
+       "original name":"Scorodocarpus_borneensis"
+      },
+     "Scurrula_parasitica":{
+       "MG94xREV with separate rates for branch sets":0.007561054351673816,
+       "Nucleotide GTR":0.007052553106338655,
+       "RELAX alternative":0.007498023178214409,
+       "RELAX null":0.007498642649500627,
+       "original name":"Scurrula_parasitica"
+      },
+     "Taxillus_chinensis":{
+       "MG94xREV with separate rates for branch sets":0.009648647198914706,
+       "Nucleotide GTR":0.008750871705086049,
+       "RELAX alternative":0.009940366557130799,
+       "RELAX null":0.009941098632464288,
+       "original name":"Taxillus_chinensis"
+      },
+     "Vitis_vinifera":{
+       "MG94xREV with separate rates for branch sets":0.01247055436637886,
+       "Nucleotide GTR":0.01125921007428114,
+       "RELAX alternative":0.01251210549256557,
+       "RELAX null":0.01250754121220506,
+       "original name":"Vitis_vinifera"
+      }
+    },
+   "attributes":{
+     "MG94xREV with separate rates for branch sets":{
+       "attribute type":"branch length",
+       "display order":1
+      },
+     "Nucleotide GTR":{
+       "attribute type":"branch length",
+       "display order":0
+      },
+     "RELAX alternative":{
+       "attribute type":"branch length",
+       "display order":2
+      },
+     "RELAX null":{
+       "attribute type":"branch length",
+       "display order":3
+      },
+     "original name":{
+       "attribute type":"node label",
+       "display order":-1
+      }
+    }
+  },
+ "data partitions":{
+   "0":{
+     "coverage":      [
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472] 
+      ],
+     "name":"relax.filter.default"
+    }
+  },
+ "fits":{
+   "MG94xREV with separate rates for branch sets":{
+     "AIC-c":7358.840641538413,
+     "Equilibrium frequencies":      [
+[0.01524312007282067],
+      [0.008198346497678092],
+      [0.007501503654368147],
+      [0.01820444010043279],
+      [0.01443062472117309],
+      [0.007761354701461986],
+      [0.007101655275530727],
+      [0.01723409919317184],
+      [0.01555794844687839],
+      [0.008367673517703867],
+      [0.007656438220730566],
+      [0.0185804309900978],
+      [0.02022018951398568],
+      [0.01087520921520212],
+      [0.009950838463946574],
+      [0.02414841758565487],
+      [0.01314368524836653],
+      [0.007069188290044682],
+      [0.006468321606827125],
+      [0.01569714268861979],
+      [0.01244309487600186],
+      [0.006692383370963574],
+      [0.006123544342500547],
+      [0.01486044682794798],
+      [0.01341515231259624],
+      [0.007215193900748423],
+      [0.006601917036413147],
+      [0.01602134835559619],
+      [0.01743526294908795],
+      [0.009377366723602891],
+      [0.008580309549661023],
+      [0.02082245619503498],
+      [0.02528720629426952],
+      [0.01360044913169313],
+      [0.01244443850858693],
+      [0.03019981671023686],
+      [0.02393933673265125],
+      [0.01287551213408177],
+      [0.01178111968712599],
+      [0.0285900930722641],
+      [0.02580948322996605],
+      [0.0138813501064365],
+      [0.01270146346955313],
+      [0.03082355772561322],
+      [0.03354379556853843],
+      [0.01804116595581398],
+      [0.01650770339908543],
+      [0.04006043475688658],
+      [0.0121940205945814],
+      [0.02707684013604096],
+      [0.0214637591973573],
+      [0.01154404965663294],
+      [0.01056282882285657],
+      [0.02563357874055639],
+      [0.01244587347369528],
+      [0.01138799944246936],
+      [0.0276360798136087],
+      [0.03007501664265004],
+      [0.01617552090267399],
+      [0.01480063439586056],
+      [0.03591776725336322] 
+      ],
+     "Log Likelihood":-3635.139469705377,
+     "Rate Distributions":{
+       "non-synonymous/synonymous rate ratio for *Reference*":        [
+[0.05907311951834375, 1] 
+        ],
+       "non-synonymous/synonymous rate ratio for *Test*":        [
+[0.05632276617008376, 1] 
+        ],
+       "non-synonymous/synonymous rate ratio for *Unclassified*":        [
+[0.05075998043614863, 1] 
+        ]
+      },
+     "display order":1,
+     "estimated parameters":44
+    },
+   "Nucleotide GTR":{
+     "AIC-c":7977.781795512019,
+     "Equilibrium frequencies":      [
+[0.2351665959753051],
+      [0.1970875159055563],
+      [0.2428012630189924],
+      [0.3249446251001461] 
+      ],
+     "Log Likelihood":-3953.83160084792,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.5101845937683149,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.01331928042556128,
+       "Substitution rate from nucleotide C to nucleotide G":0.09890376296283537,
+       "Substitution rate from nucleotide C to nucleotide T":1.170206249729432,
+       "Substitution rate from nucleotide G to nucleotide T":0.2239873808421054
+      },
+     "display order":0,
+     "estimated parameters":35
+    },
+   "RELAX alternative":{
+     "AIC-c":7363.782960700904,
+     "Log Likelihood":-3629.500114261273,
+     "Rate Distributions":{
+       "Reference":{
+         "0":{
+           "omega":0.03680780245373852,
+           "proportion":0.9208626284000648
+          },
+         "1":{
+           "omega":0.3178712871154675,
+           "proportion":0.07913737159993517
+          },
+         "2":{
+           "omega":1.220965036254596,
+           "proportion":0
+          }
+        },
+       "Test":{
+         "0":{
+           "omega":0.03462956944671233,
+           "proportion":0.9208626284000648
+          },
+         "1":{
+           "omega":0.3112116893421999,
+           "proportion":0.07913737159993517
+          },
+         "2":{
+           "omega":1.225476482298645,
+           "proportion":0
+          }
+        }
+      },
+     "display order":2,
+     "estimated parameters":52
+    },
+   "RELAX null":{
+     "AIC-c":7361.759028938471,
+     "Log Likelihood":-3629.502970382909,
+     "Rate Distributions":{
+       "Reference":{
+         "0":{
+           "omega":0.03809872037959592,
+           "proportion":0.9205066038508886
+          },
+         "1":{
+           "omega":0.2865839705899121,
+           "proportion":0.07949339614911144
+          },
+         "2":{
+           "omega":1.198196941175745,
+           "proportion":0
+          }
+        },
+       "Test":{
+         "0":{
+           "omega":0.03809872037959592,
+           "proportion":0.9205066038508886
+          },
+         "1":{
+           "omega":0.2865839705899121,
+           "proportion":0.07949339614911144
+          },
+         "2":{
+           "omega":1.198196941175745,
+           "proportion":0
+          }
+        }
+      },
+     "display order":3,
+     "estimated parameters":51
+    }
+  },
+ "input":{
+   "file name":"/blue/bot4935/rrampalli/final/Comp_Genomics/results/aligned/psbC_NT.fasta",
+   "number of sequences":15,
+   "number of sites":473,
+   "partition count":1,
+   "trees":{
+     "0":"((Erythropalum_scandens:0.0308654827,Scorodocarpus_borneensis:0.0151840377)Node1:0.0010587186,(((((Loranthus_europaeus:0.0226379961,(Moquiniella_rubra:0.0096082905,(Scurrula_parasitica:0.0075863804,Taxillus_chinensis:0.009204783100000001)Node12:0.0075691329)Node10:0.013464093)Node8:0.0118254248,(((Psittacanthus_auriculatus:0.0081071628,Psittacanthus_schiedeanus:0.0041761431)Node17:0.0006430437,Psittacanthus_rhynchanthus:0.009015706199999999)Node16:0.0045759494,(Psittacanthus_palmeri:0.0070067976,Psittacanthus_sonorae:0.0031494409)Node21:0.0027857529)Node15:0.0166001763)Node7:0.0005908946,Macrosolen_cochinchinensis:0.0123105169)Node6:0.0114787657,Nuytsia_floribunda:0.0178205616)Node5:0.0338970373,Schoepfia_jasminodora:0.055395381)Node4:0.0191955949,Vitis_vinifera:0.0360429056)"
+    }
+  },
+ "runtime":"2.5.32",
+ "test results":{
+   "LRT":0.005712243271773332,
+   "p-value":0.9397537388062612,
+   "relaxation or intensification parameter":1.018473979766901
+  },
+ "tested":{
+   "0":{
+     "Erythropalum_scandens":"Reference",
+     "Loranthus_europaeus":"Unclassified",
+     "Macrosolen_cochinchinensis":"Unclassified",
+     "Moquiniella_rubra":"Unclassified",
+     "Node1":"Reference",
+     "Node10":"Unclassified",
+     "Node12":"Unclassified",
+     "Node15":"Test",
+     "Node16":"Test",
+     "Node17":"Test",
+     "Node21":"Test",
+     "Node4":"Unclassified",
+     "Node5":"Unclassified",
+     "Node6":"Unclassified",
+     "Node7":"Unclassified",
+     "Node8":"Unclassified",
+     "Nuytsia_floribunda":"Unclassified",
+     "Psittacanthus_auriculatus":"Test",
+     "Psittacanthus_palmeri":"Test",
+     "Psittacanthus_rhynchanthus":"Test",
+     "Psittacanthus_schiedeanus":"Test",
+     "Psittacanthus_sonorae":"Test",
+     "Schoepfia_jasminodora":"Unclassified",
+     "Scorodocarpus_borneensis":"Reference",
+     "Scurrula_parasitica":"Unclassified",
+     "Taxillus_chinensis":"Unclassified",
+     "Vitis_vinifera":"Reference"
+    }
+  },
+ "timers":{
+   "Overall":{
+     "order":0,
+     "timer":57
+    },
+   "Preliminary model fitting":{
+     "order":1,
+     "timer":3
+    },
+   "RELAX alternative model fitting":{
+     "order":3,
+     "timer":1796113132
+    },
+   "RELAX null model fitting":{
+     "order":4,
+     "timer":2
+    }
+  }
+}
