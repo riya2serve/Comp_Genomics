@@ -18,3 +18,7 @@ data/unused/
 !data/.gitkeep
 __pycache__/
 logs/
+
+#Keep the alignments used in the analysis
+!results/aligned/*.fasta
+!results/concat/*.fasta
