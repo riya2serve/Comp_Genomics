@@ -28,7 +28,7 @@ Fifteen complete plastome GenBank records were downloaded from NCBI GenBank (`da
 
 Comparison taxa and their acession IDs were found in Supplementary Table S2 of Morales-Saldana et al. (2025). 
 
-# 2. Gene Selection and Classification
+## 2. Gene Selection and Classification
 Each protein-coding gene was classified as intact, pseudogenized or absent in every plastome from its GenBank annotation. Legacy and misspelled genes were standardized (e.g. `ycf6` -> *petN*, `ycf9` -> *psbZ*, `psbl` -> *psbI*). *Psittacanthus* gene status was checked against Fig 2b of Morales-Saldana et al. (2025). 
 
 ```bash
