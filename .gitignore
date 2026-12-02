@@ -1,5 +1,4 @@
 #Ignore GenBank sequence files (general use)
-*.gb
 *.gbk
 *.gbff
 *.genbank
@@ -15,7 +14,7 @@
 *.zip
 
 #Ignore GenBank sequences (specific use)
-data/*
+data/unused/
 !data/.gitkeep
 __pycache__/
 logs/
