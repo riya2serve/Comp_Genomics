@@ -16,7 +16,7 @@ This project tests whether selection intensity (k) on retained plastid genes has
 
 I predicted that there will be relaxed purifying selection on non-core photosynthesis genes, while coro photosystem genes will remain strongly conserved. 
 
-## II. Methods
+# II. Methods
 All scripts are in `scripts/` and are run from the project root. Python scripts use only the Python 3 standard library. Batch jobs were run on UF HiPerGator with SLURM.
 
 ## 1. Dataset
