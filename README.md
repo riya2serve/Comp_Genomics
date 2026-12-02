@@ -1,4 +1,5 @@
 # Relaxed Selection on Core Photosystem Genes in the Hemiparasitic Mistletoe, *Psittacanthus*
+
 Course: Comparative Genomics
 Student: Riya Rampalli
 Semester: Fall 2026
@@ -11,8 +12,8 @@ The evolution of plant parasitism has often been accompanied by changes in plast
 
 This project tests whether selection intensity (k) on retained plastid genes has shifed in *Psittacanthus* relative to its autotrophic relatives. Furthermore, it  tests whether any detected shift is dependent on gene function.
 
-- **H0 (null):** no *Psittacanthus* -specific shift in selection intensity
-- **H1 (alternative):** selection shift that depends on functional role of gene.
+- **H0 (null):** There is no *Psittacanthus*-specific shift in selection intensity
+- **H1 (alternative):** There is a *Psittacanthus*-selection shift and it depends on the functional role of genes
 
 I predicted that there will be relaxed purifying selection on non-core photosynthesis genes, while coro photosystem genes will remain strongly conserved. 
 ---
@@ -24,14 +25,14 @@ All scripts are in `scripts/` and are run from the project root. Python scripts 
 Fifteen complete plastome GenBank records were downloaded from NCBI GenBank (`data/`).
 
 - 5 *Psittacanthus* species: *P. auriculatus*, *P. palmeri*, *P. rhynchanthus*, *P. schiedeanus*, *P. sonorae* (**test** set)
-- 3 autotrophic (non-parasitic) speices: *Erythropalum scandens*, *Scorodocarpus borneensis*, *Vitis vinifera* (**reference** set)
-- 7 other parasitic species, included to build an accurate phylogeny: *Nuytsia floribunda*, *Macrosolen cochinchinensis*, *Loranthus europaeus*, *Moquiniella rubra*, *Scurrula parasitica*, *Taxillus chinensis* (Loranthaceae), and *Schoepfia jasminodora* (Schoepfiaceae)
+- 3 autotrophic (non-parasitic) species: *Erythropalum scandens*, *Scorodocarpus borneensis*, *Vitis vinifera* (**reference** set)
+- 7 other parasitic species (included to build an accurate phylogeny): *Nuytsia floribunda*, *Macrosolen cochinchinensis*, *Loranthus europaeus*, *Moquiniella rubra*, *Scurrula parasitica*, *Taxillus chinensis*, *Schoepfia jasminodora*
 
 Comparison taxa and their acession IDs were found in Supplementary Table S2 of Morales-Saldana et al. (2025). 
 ---
 
 # 2. Gene Selection and Classification
-Each protein-coding gene was classified as intact, pseudogenized (`/pseudo`) or  absent in every plastome from its GenBank annotation. Legacy and misspelled genes were standardized (e.g. `ycf6` -> *petN*, `ycf9` -> *psbZ*, `psbl` -> *psbI*). *Psittacanthus* gene status was checked against Fig 2b of Morales-Saldana et al. (2025). 
+Each protein-coding gene was classified as intact, pseudogenized or absent in every plastome from its GenBank annotation. Legacy and misspelled genes were standardized (e.g. `ycf6` -> *petN*, `ycf9` -> *psbZ*, `psbl` -> *psbI*). *Psittacanthus* gene status was checked against Fig 2b of Morales-Saldana et al. (2025). 
 
 ```bash
 python3 scripts/gene_status.py results/gene_status_Psitt.csv data/Psitt_*.gb
@@ -146,7 +147,93 @@ In the core photosystem genes, ω nearly doubled, from 0.042 in autotrophs to 0.
 
 Exploratory per-gene tests indicated that the signal is shared across the core genes, rather than being driven by a single one (Table 2). Four of the six core genes had k < 1; *psbB* was individually significant, while *psaA* was bordering on significant. 
 
-**Table 2.** 
+**Table 2.** Exploratory RELAX results for the six core photosystem genes. Values of ω are shown for the dominant ω class. P-values are Bonferroni-corrected. 
+| Gene | Protein | ω Reference → ω *Psittacanthus* | k | P (Bonferroni) | Reading |
+|------|---------|------:|-----:|-----:|---------|
+| *psbB* | PSII antenna CP47 | 0.049 → 0.151 | 0.63 | 0.03 | Relaxed, significant |
+| *psaA* | PSI reaction centre | 0.035 → 0.114 | 0.65 | 0.08 | Relaxed, borderline |
+| *psbD* | PSII reaction centre D2 | 0.007 → 0.033 | 0.69 | 0.90 | Same direction, n.s. |
+| *psbA* | PSII reaction centre D1 | 0.043 → 0.069 | 0.85 | 1 | Same direction, n.s. |
+| *psbC* | PSII antenna CP43 | 0.037 → 0.035 | 1.02 | 1 | No shift |
+| *psaB* | PSI reaction centre | 0.000 → 0.000 | 5.82* | 0.48 | No shift |
+
+\* For *psaB*, the rate of genetic change is determined by only 0.3% (2 codons) of its sequence; the other 99.7% of sites have identical ω for their **test** and **reference** sets. This k is therefore not interpretable. 
+
+Together, these results reject my null hypothesis (H0): selection intensity has shifted in *Psittacanthus*, an the shift is dependent on gene function. However, the directon of shift is opposite of my prediction. Relaxation is confined to the core photosystems genes rather than other photosynthetic genes. One possible explanation is that partial reliance on host-derived resources reduces the demand for a photosynthetic apparatus. This would parallel the loss of *ndh* in the *Psittacanthus* clade, but testing it would require broader sampling.
+
+**Limitations.** My **reference** set contains only three autotrophic lineages, two of which are from Santalales. *Psittacanthus* branches are also short. Both factors limit statistical power. The core group contains only six genes, and single-gene tests generally have low power. Gene presence and pseudogenization status relies on published annotations. 
+
+**Future Directions.** Including all Loranthaceae in my **test** set would show whether relaxation is specific to *Psittacanthus* or shared across mistletoes. Branch-sites tests could also address whether some sites are under positive selection, an alternative this design does not test. 
+---
+
+# Project Directory
+
+```
+#tree file
+Comp_Genomics/
+│
+├── README.md
+├── data/                         # 15 plastome GenBank records (.gb)
+│
+├── scripts/
+│   ├── gene_status.py            # intact / pseudo / absent table + gene groups
+│   ├── extract_genes.py          # one CDS FASTA per gene
+│   ├── run_macse.sh              # codon alignment (SLURM)
+│   ├── concatenate.py            # all-gene and per-group alignments
+│   ├── iqtree.sh                 # species tree (SLURM)
+│   ├── label_tree.py             # Test / Reference branch labels
+│   ├── run_relax.sh              # RELAX per gene group (SLURM)
+│   ├── relax_on_core.sh          # RELAX per core gene (SLURM)
+│   └── summarize_relax.py        # k, LR, P, Bonferroni table
+│
+├── results/
+│   ├── gene_status_Psitt.csv
+│   ├── gene_status_all.csv
+│   ├── cds/                      # unaligned gene FASTAs
+│   ├── aligned/                  # MACSE codon alignments
+│   ├── concat/                   # concatenated alignments + partitions
+│   ├── tree/                     # IQ-TREE output, labelled tree
+│   ├── relax/                    # group-level RELAX JSON + summary
+│   └── relax_core/               # per-gene RELAX JSON + summary
+│
+└── figures/
+    ├── species_tree.png
+    └── relax_k_by_group.png
+``` 
+
+---
+# References
+1. Carmona-Gallego I, Roldán-Palacio FJ, Murillo-Serna JS. 2026. Novelties in *Psittacanthus* (Loranthaceae) from Colombia: a new species and four new records for the Andean and Amazon Regions. *Plant Ecology and Evolution* 159:347–355.
+
+2. Edlund et al. 2025. *[complete citation]*
+
+3. Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS. 2018. UFBoot2: improving the ultrafast bootstrap approximation. *Molecular Biology and Evolution* 35:518–522.
+
+4. Kalyaanamoorthy S, Minh BQ, Wong TKF, von Haeseler A, Jermiin LS. 2017. ModelFinder: fast model selection for accurate phylogenetic estimates. *Nature Methods* 14:587–589.
+
+5. Kosakovsky Pond SL, Poon AFY, Velazquez R, et al. 2020. HyPhy 2.5: a customizable platform for evolutionary hypothesis testing using phylogenies. *Molecular Biology and Evolution* 37:295–299.
+
+6. Minh BQ, Schmidt HA, Chernomor O, et al. 2020. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. *Molecular Biology and Evolution* 37:1530–1534.
+
+7. Morales-Saldaña S, Barraza-Ochoa AI, Villafán E, Vásquez-Aguilar AA, Ramírez-Barahona S, Ibarra-Laclette E, Ornelas JF. 2025. Comparative plastomes of five *Psittacanthus* species: genome organization, structural features, and patterns of pseudogenization and gene loss. *AoB PLANTS* 17:plaf032.
+
+8. Nickrent DL. 2020. Parasitic angiosperms: how often and how many? *Taxon* 69:5–27.
+
+9. Peterson et al. 2025. *[complete citation]*
+
+10. Ranwez V, Douzery EJP, Cambon C, Chantret N, Delsuc F. 2018. MACSE v2: toolkit for the alignment of coding sequences accounting for frameshifts and stop codons. *Molecular Biology and Evolution* 35:2582–2584.
+
+11. Wertheim JO, Murrell B, Smith MD, Kosakovsky Pond SL, Scheffler K. 2015. RELAX: detecting relaxed selection in a phylogenetic framework. *Molecular Biology and Evolution* 32:820–832.
+
+
+
+
+
+
+
+
+
+
 
 
 
