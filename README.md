@@ -1,8 +1,11 @@
 # Comp_Genomics
 Final Project - follows an Introduction-Methods-Results/Discussion structure.
 
-# Project Title
-
+# Relaxed Selection on Core Photosystem Genes in the Hemiparasitic Mistletoe, Psittacanthus
+Course: Comparative Genomics
+Student: Riya Rampalli
+Semester: Fall 2026
+-------------------------------------------------------------------------------------------
 ## I. Introduction 
 Why is this question important? 
 How would you address the knowledge gap?
