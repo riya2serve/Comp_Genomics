@@ -1,0 +1,108 @@
+#nexus
+begin sets;
+  charset rpl14 = 1-366;
+  charset rpl2 = 367-1203;
+  charset rpl20 = 1204-1596;
+  charset rpl22 = 1597-2133;
+  charset rpl23 = 2134-2412;
+  charset rpoA = 2413-3435;
+  charset rpoB = 3436-6678;
+  charset rpoC1 = 6679-8787;
+  charset rpoC2 = 8788-13098;
+  charset rps11 = 13099-13533;
+  charset rps12 = 13534-13944;
+  charset rps14 = 13945-14244;
+  charset rps18 = 14245-14607;
+  charset rps19 = 14608-14892;
+  charset rps2 = 14893-15606;
+  charset rps3 = 15607-16260;
+  charset rps4 = 16261-16863;
+  charset rps7 = 16864-17328;
+  charset rps8 = 17329-17739;
+  charset psaA = 17740-19989;
+  charset psaB = 19990-22194;
+  charset psbA = 22195-23253;
+  charset psbB = 23254-24777;
+  charset psbC = 24778-26196;
+  charset psbD = 26197-27255;
+  charset atpA = 27256-28794;
+  charset atpB = 28795-30297;
+  charset atpF = 30298-30852;
+  charset atpH = 30853-31095;
+  charset atpI = 31096-31857;
+  charset petA = 31858-32835;
+  charset petB = 32836-33480;
+  charset petD = 33481-34011;
+  charset petG = 34012-34122;
+  charset petL = 34123-34215;
+  charset petN = 34216-34302;
+  charset psaC = 34303-34545;
+  charset psaJ = 34546-34707;
+  charset psbE = 34708-34956;
+  charset psbF = 34957-35073;
+  charset psbH = 35074-35310;
+  charset psbI = 35311-35418;
+  charset psbJ = 35419-35538;
+  charset psbK = 35539-35739;
+  charset psbL = 35740-35934;
+  charset psbM = 35935-36060;
+  charset psbN = 36061-36192;
+  charset psbT = 36193-36297;
+  charset psbZ = 36298-36483;
+  charset rbcL = 36484-37920;
+  charset ycf3 = 37921-38430;
+  charset ycf4 = 38431-38997;
+  charpartition mymodels =
+    TVM+F+G4: rpl14,
+    K3Pu+F+G4: rpl2,
+    K3Pu+F+G4: rpl20,
+    TVM+F+G4: rpl22,
+    K3Pu+F: rpl23,
+    TVM+F+G4: rpoA,
+    TVM+F+G4: rpoB,
+    TVM+F+G4: rpoC1,
+    TVM+F+G4: rpoC2,
+    K3P+G4: rps11,
+    K2P+G4: rps12,
+    K3P+G4: rps14,
+    K3Pu+F+G4: rps18,
+    K3Pu+F+I: rps19,
+    K3Pu+F+I: rps2,
+    K3Pu+F+G4: rps3,
+    K3Pu+F+G4: rps4,
+    K3Pu+F: rps7,
+    K3Pu+F+G4: rps8,
+    TVM+F+G4: psaA,
+    TVM+F+I: psaB,
+    TIM+F+G4: psbA,
+    TVM+F+G4: psbB,
+    TVM+F+G4: psbC,
+    K3Pu+F+G4: psbD,
+    K3Pu+F+G4: atpA,
+    K3Pu+F+G4: atpB,
+    K3Pu+F+G4: atpF,
+    K3P+I: atpH,
+    TVM+F+G4: atpI,
+    K3Pu+F+G4: petA,
+    TVM+F+G4: petB,
+    K3Pu+F+G4: petD,
+    HKY+F: petG,
+    TPM2u+F: petL,
+    TPM3+I: petN,
+    K3P+G4: psaC,
+    HKY+F+I: psaJ,
+    K3Pu+F+G4: psbE,
+    K3P+I: psbF,
+    HKY+F+G4: psbH,
+    K2P+I: psbI,
+    TPM3u+F: psbJ,
+    TVM+F+I: psbK,
+    HKY+F+I: psbL,
+    HKY+F+G4: psbM,
+    K2P+G4: psbN,
+    TPM2+G4: psbT,
+    K3Pu+F+G4: psbZ,
+    TVM+F+G4: rbcL,
+    K3Pu+F+G4: ycf3,
+    TVM+F+G4: ycf4;
+end;
