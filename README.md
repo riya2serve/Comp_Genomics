@@ -16,6 +16,7 @@ This project tests whether selection intensity (k) on retained plastid genes has
 - **H1 (alternative):** There is a *Psittacanthus*-selection shift and it depends on the functional role of genes
 
 I predicted that there will be relaxed purifying selection on non-core photosynthesis genes, while coro photosystem genes will remain strongly conserved. 
+
 ---
 
 ## II. Methods
@@ -29,6 +30,7 @@ Fifteen complete plastome GenBank records were downloaded from NCBI GenBank (`da
 - 7 other parasitic species (included to build an accurate phylogeny): *Nuytsia floribunda*, *Macrosolen cochinchinensis*, *Loranthus europaeus*, *Moquiniella rubra*, *Scurrula parasitica*, *Taxillus chinensis*, *Schoepfia jasminodora*
 
 Comparison taxa and their acession IDs were found in Supplementary Table S2 of Morales-Saldana et al. (2025). 
+
 ---
 
 # 2. Gene Selection and Classification
@@ -47,6 +49,7 @@ Genes were assigned to one of three functional categories **before** any downstr
 | Control (non-photosynthetic) | *rps2, rps3, rps4, rps7, rps8, rps11, rps12, rps14, rps18, rps19, rpl2, rpl14, rpl22, rpl23, rpoA, rpoB, rpoC1, rpoC2* | 19| 
 
 Only genes that were intact in all 15 species (~52) were analyzed further. I excluded *ndh* genes; *accD, ccsA, cemA, clpP, ycf1* and *ycf2*, because of mixed and/or unclear function and poor alignment; *psaI, rpl16*, and *atpE*, which were pseudogenized and/or unannotated in one or more comparison species.
+
 ---
 
 ## 3. Extraction of Coding Sequences
@@ -121,6 +124,7 @@ python3 scripts/summarize_relax.py results/relax/relax_summary.csv \
         results/relax/Core.json results/relax/Other.json results/relax/Control.json
 ```
 Group tests were run using `scripts/run_relax.sh`. Per-gene tests (for the 6 core genes) were run using `scripts/relax/relax_on_core.sh`).
+
 ---
 
 # III. Results and Discussion
@@ -164,6 +168,7 @@ Together, these results reject my null hypothesis (H0): selection intensity has 
 **Limitations.** My **reference** set contains only three autotrophic lineages, two of which are from Santalales. *Psittacanthus* branches are also short. Both factors limit statistical power. The core group contains only six genes, and single-gene tests generally have low power. Gene presence and pseudogenization status relies on published annotations. 
 
 **Future Directions.** Including all Loranthaceae in my **test** set would show whether relaxation is specific to *Psittacanthus* or shared across mistletoes. Branch-sites tests could also address whether some sites are under positive selection, an alternative this design does not test. 
+
 ---
 
 # Project Directory
@@ -202,6 +207,7 @@ Comp_Genomics/
 ``` 
 
 ---
+
 # References
 1. Carmona-Gallego I, Roldán-Palacio FJ, Murillo-Serna JS. 2026. Novelties in *Psittacanthus* (Loranthaceae) from Colombia: a new species and four new records for the Andean and Amazon Regions. *Plant Ecology and Evolution* 159:347–355.
 
