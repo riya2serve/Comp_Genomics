@@ -253,7 +253,7 @@ Comp_Genomics/
 
 8. Nickrent DL. 2020. Parasitic angiosperms: how often and how many? *Taxon* 69:5–27.
    
-9. Peterson G, Cuenca A, Seberg, O. 2015. Plastome evolution in hemiparasitic mistletoes. *Genome Biology and Evolution* 7(9):2520-2532.
+9. Petersen G, Cuenca A, Seberg, O. 2015. Plastome evolution in hemiparasitic mistletoes. *Genome Biology and Evolution* 7(9):2520-2532.
     
 10. Petersen G. 2026. Repeated loss of plastid NDH during evolution of land plants. *Ann Bot* 137(1):25-46.
     
