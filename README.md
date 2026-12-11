@@ -53,7 +53,7 @@ python3 scripts/extract_genes.py results/gene_status_all.csv results/cds data/*.
 ```
 
 ## 4. Codon Alignment
-Each gene was aligned codon-by-codon using MACSE v2.07 (Ranwez et al., 2018) and the plastid genetic code (table 11). Terminal stop codons were removed and frameshifts and/or internal stops were masked, for compatibility with HyPhy. 
+Each gene was aligned codon-by-codon using MACSE v2.07 (Ranwez et al., 2018) and the plastid genetic code (translation table 11). Terminal stop codons were removed and frameshifts and/or internal stops were masked, for compatibility with HyPhy. 
 
 ```bash
 macse -prog alignSequences -seq results/cds/${gene}.fasta -gc_def 11 \
