@@ -24,12 +24,12 @@ All scripts are in `scripts/` and are run from the project root. Python scripts 
 mkdir -p logs
 python3 scripts/gene_status.py results/gene_status_all.csv data/*.gb
 python3 scripts/extract_genes.py results/gene_status_all.csv results/cds data/*.gb
-sbatch scripts/run_macse.sh
+sbatch  scripts/run_macse.sh
 python3 scripts/concatenate.py results/gene_status_all.csv results/aligned results/concat
-sbatch scripts/iqtree.sh
+sbatch  scripts/iqtree.sh
 python3 scripts/label_tree.py results/tree/all_genes.treefile results/tree/labelled.nwk
-sbatch scripts/run_relax.sh
-sbatch scripts/relax_on_core.sh
+sbatch  scripts/run_relax.sh
+sbatch  scripts/relax_on_core.sh
 python3 scripts/summarize_relax.py results/relax/relax_summary.csv \
         results/relax/Core.json results/relax/Other.json results/relax/Control.json
 python3 scripts/summarize_relax.py results/relax_core_genes_summary.csv \
@@ -45,6 +45,9 @@ Fifteen complete plastome GenBank records were downloaded from NCBI GenBank (Say
 - 7 other parasitic species (included to build an accurate phylogeny): *Nuytsia floribunda*, *Macrosolen cochinchinensis*, *Loranthus europaeus*, *Moquiniella rubra*, *Scurrula parasitica*, *Taxillus chinensis*, *Schoepfia jasminodora*
 
 Comparison taxa and their acession IDs were found in Supplementary Table S2 of Morales-Saldana et al. (2025). 
+| **Species** | **Role** | **Accession** | **File** |
+|-------|-------|-------|------:|
+|Psittacanthus auriculatus | Test |
 
 ## 2. Gene Selection and Classification
 Each protein-coding gene was classified as intact, pseudogenized or absent in every plastome from its GenBank annotation. Legacy and misspelled genes were standardized (e.g. `ycf6` -> *petN*, `ycf9` -> *psbZ*, `psbl` -> *psbI*). *Psittacanthus* gene status was checked against Fig 2b of Morales-Saldana et al. (2025). 
