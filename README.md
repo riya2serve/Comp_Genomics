@@ -162,13 +162,13 @@ The phylogeny recovered *Psittacanthus* as a clade with 100% bootstrap support, 
 
 ![Species phylogeny](figures/species_tree.png)
 
-**Figure 1.** Maximum-likelihood phylogeny of 15 species inferred from 52 concatenated plastid genes, rooted on *V. vinifera*. Numbers at nodes are ultrafast bootstrap support values (%). Blue branches and the grey box (including stem branch) are the RELAX *test* set; species colored in orange are the autotrophic (non-parasitic) *reference* set. Scale bar represents the substitutions per site.
+**Figure 1.** Maximum-likelihood phylogeny of 15 species inferred from 52 concatenated plastid genes, rooted on *V. vinifera*. Numbers at nodes are ultrafast bootstrap support values (%). Blue branches and the grey box (including stem branch) are the RELAX *test* set; species colored in orange are the autotrophic (non-parasitic) *reference* set. Scale bar represents the substitutions per site. Made in IQ-TREE. 
 
 RELAX detected significant relaxation of selection in only the core photosystem genes (k = 0.78; Bonferroni-corrected p-value = 0.001; Figure 2, Table 1). The other photosynthetic genes (k = 0.95) and control genes (k = 1.01) showed no significant shift.
 
 ![RELAX k by gene group](figures/relax_k_by_group.png)
 
-**Figure 2.** RELAX selection parameter (k) for each gene category. The dashed line marks k = 1 (no difference between **test** and **reference** branches). P-values are Bonferroni-corrected. 
+**Figure 2.** RELAX selection parameter (k) for each gene category. The dashed line marks k = 1 (no difference between **test** and **reference** branches). P-values are Bonferroni-corrected. Made in BioRender.
 
 **Table 1.** RELAX results per gene category. Values of ω are shown for the dominant ω class.
 | Group | Genes | k | LR | P | P (Bonferroni) | ω Test | ω Reference | Result |
