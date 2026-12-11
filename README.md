@@ -46,8 +46,22 @@ Fifteen complete plastome GenBank records were downloaded from NCBI GenBank (Say
 
 Comparison taxa and their acession IDs were found in Supplementary Table S2 of Morales-Saldana et al. (2025). 
 | **Species** | **Role** | **Accession** | **File** |
-|-------|-------|-------|------:|
-|Psittacanthus auriculatus | Test |
+|-------|-------|-------|-------|
+| *Psittacanthus auriculatus* | Test | PP236145.1 | `Psitt_auriculatus_seq.gb` |
+| *Psittacanthus palmeri* | Test | PP236144.1 | `Psitt_palmeri_seq.gb` |
+| *Psittacanthus rhynchanthus* | Test | PP579889.1 | `Psitt_rhynchanthus_seq.gb` |
+| *Psittacanthus schiedeanus* | Test | OR701826.1 | `Psitt_schiedeanus_seq.gb` |
+| *Psittacanthus sonorae* | Test | PP313080.1 | `Psitt_sonorae_seq.gb` |
+| *Erythropalum scandens* | Reference | MG661263.1 | `Eryth.scandens.gb` |
+| *Scorodocarpus borneensis* | Reference | OR684446.1 | `Scoro_borneensis.gb` |
+| *Vitis vinifera* | Reference | NC_007957.1 | `Vitis_vinifera.gb` |
+| *Nuytsia floribunda* | Other | MT987640.1 | `Nuyt_floribunda.gb` |
+| *Macrosolen cochinchinensis* | Other | MH161424.1 | `Macro_cochinchinensis.gb` |
+| *Loranthus europaeus* | Other | MT987629.1 | `Loran_europaeus.gb` |
+| *Moquiniella rubra* | Other | MT987639.1 | `Moquin_rubra.gb` |
+| *Scurrula parasitica* | Other | NC_040862.1 | `Scurr_parasitica.gb` |
+| *Taxillus chinensis* | Other | KY996492.1 | `Taxil_chinensis.gb` |
+| *Schoepfia jasminodora* | Other | KX775962.1 | `Schoe_jasminodora.gb` |
 
 ## 2. Gene Selection and Classification
 Each protein-coding gene was classified as intact, pseudogenized or absent in every plastome from its GenBank annotation. Legacy and misspelled genes were standardized (e.g. `ycf6` -> *petN*, `ycf9` -> *psbZ*, `psbl` -> *psbI*). *Psittacanthus* gene status was checked against Fig 2b of Morales-Saldana et al. (2025). 
