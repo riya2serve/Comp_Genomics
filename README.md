@@ -69,7 +69,7 @@ Each protein-coding gene was classified as intact, pseudogenized or absent in ev
 
 ```bash
 python3  scripts/gene_status.py results/gene_status_Psitt.csv data/Psitt_*.gb
-python 3 scripts/gene_status.py results/gene_status_all.csv data/*.gb
+python3  scripts/gene_status.py results/gene_status_all.csv data/*.gb
 ```
 Genes were assigned to one of three functional categories **before** any downstream analysis:
 
