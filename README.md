@@ -5,7 +5,7 @@ Student: Riya Rampalli
 Semester: Fall 2026
 
 # I. Introduction
-The evolution of plant parasitism has often been accompanied by changes in plastid genomes (plastomes). These changes include gene loss, pseudogenization, and shifts in selection pressure (Peterson et al., 2025; Edlund et al., 2025). The extent of these changes tends to correlate with the degree of a dependence on a host. Holoparasites obtain all of their carbon from hosts and have lost the ability to photosynthesize; hemiparasites remain photosynthetic while still relying on water and mineral nutrients from their hosts (Nickrent, 2020). Relaxed selection on plastid genes has been reported in hemiparasitic Santalales (Edlund et al., 2025).
+The evolution of plant parasitism has often been accompanied by changes in plastid genomes (plastomes). These changes include gene loss, pseudogenization, and shifts in selection pressure (Petersen et al., 2025; Edlund et al., 2025). The extent of these changes tends to correlate with the degree of a dependence on a host. Holoparasites obtain all of their carbon from hosts and have lost the ability to photosynthesize; hemiparasites remain photosynthetic while still relying on water and mineral nutrients from their hosts (Nickrent, 2020). Relaxed selection on plastid genes has been reported in hemiparasitic Santalales (Edlund et al., 2025).
 
 *Psittacanthus* is the largest geneus of New World mistletoes (Loranthaceae, Santalales), with ~110 species ranging from Baja, California to northern Argentina (Carmona-Gallego et al., 2026). Morales-Saldana et al. (2025) sequenced the plastomes of five *Psittacanthus* species and found that 10 of their 11 *ndh* genes have been lost. The remaining one appears to be pseudogenized; other photosynthesis genes are intact. An intact gene, however, can still be under weaker purifying selection than in a fully autotrophic (non-parasitic) plant. Whether these retained photosynthesis genes in *Psittacanthus* have experienced a shift in selective pressure remains unknown. 
 
@@ -195,22 +195,22 @@ Comp_Genomics/
 # References
 1. Carmona-Gallego I, Roldán-Palacio FJ, Murillo-Serna JS. 2026. Novelties in *Psittacanthus* (Loranthaceae) from Colombia: a new species and four new records for the Andean and Amazon Regions. *Plant Ecology and Evolution* 159:347–355.
 
-2. Edlund et al. 2025. *[complete citation]*
+2. Edlund M, Anderson BM, Su HJ, Robison T, Caraballo-Ortiz MA, Der JP, Nickrent DL, Petersen G. Plastome evolution in Santalales involves relaxed selection prior to loss of ndh genes and major boundary shifts of the inverted repeat. *Ann Bot.* 135(3):515-530.
+   
+3. Gitte, P. 2026. Repeated loss of plastid NDH during evolution of land plants, *Ann Bot.* 137(1):25–46.
+   
+4. Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS. 2018. UFBoot2: improving the ultrafast bootstrap approximation. *Molecular Biology and Evolution* 35:518–522.
 
-3. Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS. 2018. UFBoot2: improving the ultrafast bootstrap approximation. *Molecular Biology and Evolution* 35:518–522.
+5. Kalyaanamoorthy S, Minh BQ, Wong TKF, von Haeseler A, Jermiin LS. 2017. ModelFinder: fast model selection for accurate phylogenetic estimates. *Nature Methods* 14:587–589.
 
-4. Kalyaanamoorthy S, Minh BQ, Wong TKF, von Haeseler A, Jermiin LS. 2017. ModelFinder: fast model selection for accurate phylogenetic estimates. *Nature Methods* 14:587–589.
+6. Kosakovsky Pond SL, Poon AFY, Velazquez R, et al. 2020. HyPhy 2.5: a customizable platform for evolutionary hypothesis testing using phylogenies. *Molecular Biology and Evolution* 37:295–299.
 
-5. Kosakovsky Pond SL, Poon AFY, Velazquez R, et al. 2020. HyPhy 2.5: a customizable platform for evolutionary hypothesis testing using phylogenies. *Molecular Biology and Evolution* 37:295–299.
+7. Minh BQ, Schmidt HA, Chernomor O, et al. 2020. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. *Molecular Biology and Evolution* 37:1530–1534.
 
-6. Minh BQ, Schmidt HA, Chernomor O, et al. 2020. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. *Molecular Biology and Evolution* 37:1530–1534.
+8. Morales-Saldaña S, Barraza-Ochoa AI, Villafán E, Vásquez-Aguilar AA, Ramírez-Barahona S, Ibarra-Laclette E, Ornelas JF. 2025. Comparative plastomes of five *Psittacanthus* species: genome organization, structural features, and patterns of pseudogenization and gene loss. *AoB PLANTS* 17:plaf032.
 
-7. Morales-Saldaña S, Barraza-Ochoa AI, Villafán E, Vásquez-Aguilar AA, Ramírez-Barahona S, Ibarra-Laclette E, Ornelas JF. 2025. Comparative plastomes of five *Psittacanthus* species: genome organization, structural features, and patterns of pseudogenization and gene loss. *AoB PLANTS* 17:plaf032.
-
-8. Nickrent DL. 2020. Parasitic angiosperms: how often and how many? *Taxon* 69:5–27.
-
-9. Peterson et al. 2025. *[complete citation]*
-
+9. Nickrent DL. 2020. Parasitic angiosperms: how often and how many? *Taxon* 69:5–27.
+    
 10. Ranwez V, Douzery EJP, Cambon C, Chantret N, Delsuc F. 2018. MACSE v2: toolkit for the alignment of coding sequences accounting for frameshifts and stop codons. *Molecular Biology and Evolution* 35:2582–2584.
 
 11. Wertheim JO, Murrell B, Smith MD, Kosakovsky Pond SL, Scheffler K. 2015. RELAX: detecting relaxed selection in a phylogenetic framework. *Molecular Biology and Evolution* 32:820–832.
