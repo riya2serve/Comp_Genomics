@@ -38,7 +38,7 @@ python3 scripts/summarize_relax.py results/relax_core/core_genes_summary.csv \
 ```
 
 ## 1. Dataset
-Fifteen complete plastome GenBank records were downloaded from NCBI GenBank (Sayers et al., 2025) and are stored in (`data/`).
+Fifteen complete plastome GenBank records were downloaded from NCBI GenBank and are stored in (`data/`).
 
 - 5 *Psittacanthus* species: *P. auriculatus*, *P. palmeri*, *P. rhynchanthus*, *P. schiedeanus*, *P. sonorae* (**test** set)
 - 3 autotrophic (non-parasitic) species: *Erythropalum scandens*, *Scorodocarpus borneensis*, *Vitis vinifera* (**reference** set)
@@ -259,6 +259,6 @@ Comp_Genomics/
     
 12. Ranwez V, Douzery EJP, Cambon C, Chantret N, Delsuc F. 2018. MACSE v2: toolkit for the alignment of coding sequences accounting for frameshifts and stop codons. *Molecular Biology and Evolution* 35:2582–2584.
     
-13. Sayers EW, Cavanaugh M, Frisée L, Pruitt KD, 
-
-15. Wertheim JO, Murrell B, Smith MD, Kosakovsky Pond SL, Scheffler K. 2015. RELAX: detecting relaxed selection in a phylogenetic framework. *Molecular Biology and Evolution* 32:820–832.
+13. Wertheim JO, Murrell B, Smith MD, Kosakovsky Pond SL, Scheffler K. 2015. RELAX: detecting relaxed selection in a phylogenetic framework. *Molecular Biology and Evolution* 32:820–832.
+    
+14. Wicke S, Müller KF, dePamphilis CW, Quandt D, Bellot S, Schneeweiss GM. 2016. Mechanistic mode of evolutionary rate variation en route to a nonphotosynthetic lifestyle in plants. *PNAS* 113(32):9045-9050. 
