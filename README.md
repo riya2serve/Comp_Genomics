@@ -5,11 +5,11 @@ Student: Riya Rampalli
 Semester: Fall 2026
 
 # I. Introduction
-The evolution of plant parasitism has often been accompanied by changes in plastid genomes (plastomes). These changes include gene loss, pseudogenization, and shifts in selection pressure (Petersen et al., 2025; Edlund et al., 2025). The extent of these changes tends to correlate with the degree of a dependence on a host. Holoparasites obtain all of their carbon from hosts and have lost the ability to photosynthesize; hemiparasites remain photosynthetic while still relying on water and mineral nutrients from their hosts (Nickrent, 2020). Relaxed selection on plastid genes has been reported in hemiparasitic Santalales (Edlund et al., 2025).
+The evolution of plant parasitism has often been accompanied by changes in plastid genomes (plastomes). These changes include gene loss, pseudogenization, and shifts in selection pressure (Wicke et al., 2016; Edlund et al., 2025). The extent of these changes tends to correlate with the degree of a dependence on a host. Holoparasites obtain all of their carbon from hosts and have lost the ability to photosynthesize; hemiparasites remain photosynthetic while still relying on water and mineral nutrients from their hosts (Nickrent, 2020). Relaxed selection on plastid genes has been reported in hemiparasitic Santalales (Petersen et al., 2015; Edlund et al., 2025).
 
 *Psittacanthus* is the largest geneus of New World mistletoes (Loranthaceae, Santalales), with ~110 species ranging from Baja, California to northern Argentina (Carmona-Gallego et al., 2026). Morales-Saldana et al. (2025) sequenced the plastomes of five *Psittacanthus* species and found that 10 of their 11 *ndh* genes have been lost. The remaining one appears to be pseudogenized; other photosynthesis genes are intact. An intact gene, however, can still be under weaker purifying selection than in a fully autotrophic (non-parasitic) plant. Whether these retained photosynthesis genes in *Psittacanthus* have experienced a shift in selective pressure remains unknown. 
 
-This project tests whether selection intensity (k) on retained plastid genes has shifed in *Psittacanthus* relative to its autotrophic relatives. Furthermore, it  tests whether any detected shift is dependent on gene function.
+Answering this question requires a comparative approach. One approach for detecting shifts in selective pressure involves comparing the rates of nonsynonymous (protein-changing) and synonymous (silent) substitutions. This project tests whether selection intensity (k) on retained plastid genes has shifed in *Psittacanthus* relative to its autotrophic relatives. Furthermore, it  tests whether any detected shift is dependent on gene function.
 
 - **H0 (null):** There is no *Psittacanthus*-specific shift in selection intensity
 - **H1 (alternative):** There is a *Psittacanthus*-selection shift and it depends on the functional role of genes
@@ -19,8 +19,26 @@ I predicted that there will be relaxed purifying selection on non-core photosynt
 # II. Methods
 All scripts are in `scripts/` and are run from the project root. Python scripts use only the Python 3 standard library. Batch jobs were run on UF HiPerGator with SLURM.
 
+*Run order* of SLURM jobs (logs written to (`logs/`); must exist before submitting job):
+```bash
+mkdir -p logs
+python3 scripts/gene_status.py results/gene_status_all.csv data/*.gb
+python3 scripts/extract_genes.py results/gene_status_all.csv results/cds data/*.gb
+sbatch scripts/run_macse.sh
+python3 scripts/concatenate.py results/gene_status_all.csv results/aligned results/concat
+sbatch scripts/iqtree.sh
+python3 scripts/label_tree.py results/tree/all_genes.treefile results/tree/labelled.nwk
+sbatch scripts/run_relax.sh
+sbatch scripts/relax_on_core.sh
+python3 scripts/summarize_relax.py results/relax/relax_summary.csv \
+        results/relax/Core.json results/relax/Other.json results/relax/Control.json
+python3 scripts/summarize_relax.py results/relax_core_genes_summary.csv \
+        results/relax_core/psaA.json results/relax_core/psaB.json results/relax_core/psbA.json \
+        results/relax_core/psbB.json results/relax_core/psbC.json results/relax_core/psbD.json 
+```
+
 ## 1. Dataset
-Fifteen complete plastome GenBank records were downloaded from NCBI GenBank (`data/`).
+Fifteen complete plastome GenBank records were downloaded from NCBI GenBank (Sayers et al., 2025) and are stored in (`data/`).
 
 - 5 *Psittacanthus* species: *P. auriculatus*, *P. palmeri*, *P. rhynchanthus*, *P. schiedeanus*, *P. sonorae* (**test** set)
 - 3 autotrophic (non-parasitic) species: *Erythropalum scandens*, *Scorodocarpus borneensis*, *Vitis vinifera* (**reference** set)
