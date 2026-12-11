@@ -32,7 +32,7 @@ sbatch  scripts/run_relax.sh
 sbatch  scripts/relax_on_core.sh
 python3 scripts/summarize_relax.py results/relax/relax_summary.csv \
         results/relax/Core.json results/relax/Other.json results/relax/Control.json
-python3 scripts/summarize_relax.py results/relax_core_genes_summary.csv \
+python3 scripts/summarize_relax.py results/relax_core/core_genes_summary.csv \
         results/relax_core/psaA.json results/relax_core/psaB.json results/relax_core/psbA.json \
         results/relax_core/psbB.json results/relax_core/psbC.json results/relax_core/psbD.json 
 ```
@@ -44,7 +44,8 @@ Fifteen complete plastome GenBank records were downloaded from NCBI GenBank (Say
 - 3 autotrophic (non-parasitic) species: *Erythropalum scandens*, *Scorodocarpus borneensis*, *Vitis vinifera* (**reference** set)
 - 7 other parasitic species (included to build an accurate phylogeny): *Nuytsia floribunda*, *Macrosolen cochinchinensis*, *Loranthus europaeus*, *Moquiniella rubra*, *Scurrula parasitica*, *Taxillus chinensis*, *Schoepfia jasminodora*
 
-Comparison taxa and their acession IDs were found in Supplementary Table S2 of Morales-Saldana et al. (2025). 
+Comparison taxa and their acession IDs were found in Supplementary Table S2 of Morales-Saldana et al. (2025). The table has been adapted and modified here:
+
 | **Species** | **Role** | **Accession** | **File** |
 |-------|-------|-------|-------|
 | *Psittacanthus auriculatus* | Test | PP236145.1 | `Psitt_auriculatus_seq.gb` |
@@ -64,10 +65,10 @@ Comparison taxa and their acession IDs were found in Supplementary Table S2 of M
 | *Schoepfia jasminodora* | Other | KX775962.1 | `Schoe_jasminodora.gb` |
 
 ## 2. Gene Selection and Classification
-Each protein-coding gene was classified as intact, pseudogenized or absent in every plastome from its GenBank annotation. Legacy and misspelled genes were standardized (e.g. `ycf6` -> *petN*, `ycf9` -> *psbZ*, `psbl` -> *psbI*). *Psittacanthus* gene status was checked against Fig 2b of Morales-Saldana et al. (2025). 
+Each protein-coding gene was classified as intact, pseudogenized or absent in every plastome from its GenBank annotation. Legacy and misspelled genes were standardized in both `scripts/gene_status.py` and `scripts/extract_genes.py` (e.g. `ycf6` -> *petN*, `ycf9` -> *psbZ*, `psbl` -> *psbI*). *Psittacanthus* gene status was checked against Fig 2b of Morales-Saldana et al. (2025). 
 
 ```bash
-python3 scripts/gene_status.py results/gene_status_Psitt.csv data/Psitt_*.gb
+python3  scripts/gene_status.py results/gene_status_Psitt.csv data/Psitt_*.gb
 python 3 scripts/gene_status.py results/gene_status_all.csv data/*.gb
 ```
 Genes were assigned to one of three functional categories **before** any downstream analysis:
@@ -78,22 +79,22 @@ Genes were assigned to one of three functional categories **before** any downstr
 | Other photosynthetic | *psaC, psaJ, psbE, psbF, psbH, psbI, psbJ, psbK, psbL, psbM, psbN, psbT, psbZ, petA, petB, petD, petG, petL, petN, atpA, atpB, atpF, atpH, atpI, rbcL, ycf3, ycf4* | 27 |
 | Control (non-photosynthetic) | *rps2, rps3, rps4, rps7, rps8, rps11, rps12, rps14, rps18, rps19, rpl2, rpl14, rpl22, rpl23, rpoA, rpoB, rpoC1, rpoC2* | 19| 
 
-Only genes that were intact in all 15 species (~52) were analyzed further. I excluded *ndh* genes; *accD, ccsA, cemA, clpP, ycf1* and *ycf2*, because of mixed and/or unclear function and poor alignment; *psaI, rpl16*, and *atpE*, which were pseudogenized and/or unannotated in one or more comparison species.
+Only genes that were intact in all 15 species (52) were analyzed further. I excluded *ndh* genes; *accD, ccsA, cemA, clpP, ycf1* and *ycf2*, because of mixed and/or unclear function and poor alignment; *psaI, rpl16*, and *atpE*, which were pseudogenized and/or unannotated in one or more comparison species.
 
 ## 3. Extraction of Coding Sequences
-Coding sequences of each intact gene were cut away from every plastome using its GenBank coordinates. Sequences were written to one FASTA file per gene. Since each plastid gene is single-copy (inverted repeats are identical) and inherited as a non-recombining unit, genes with the same name were treated as orthologs. 
+Coding sequences of each intact gene were cut away from every plastome using its GenBank coordinates. Sequences were written to one FASTA file per gene. Since each plastid gene is single-copy and inherited as a non-recombining unit, genes with the same name were treated as orthologs. 
 
 ```bash
 python3 scripts/extract_genes.py results/gene_status_all.csv results/cds data/*.gb
 ```
 
 ## 4. Codon Alignment
-Each gene was aligned codon-by-codon using MACSE v2.07 (Ranwez et al., 2018) and the plastid genetic code (translation table 11). Terminal stop codons were removed and frameshifts and/or internal stops were masked, for compatibility with HyPhy. 
+Each gene was aligned codon-by-codon using MACSE v2.07 (Ranwez et al., 2018) and the plastid genetic code (translation table 11). Terminal stop codons were removed and frameshifts and/or internal stops were masked, for compatibility with HyPhy v2.5.32 (Kosakovsky-Pond et al., 2020). 
 
 ```bash
 macse -prog alignSequences -seq results/cds/${gene}.fasta -gc_def 11 \
-    -out_NT results/aligned/{gene}_raw_NT.fasta \
-    -out_AA results/aligned/{gene}_raw_AA.fasta
+    -out_NT results/aligned/${gene}_raw_NT.fasta \
+    -out_AA results/aligned/${gene}_raw_AA.fasta
 
 macse -prog exportAlignment -align results/aligned/${gene}_raw_NT.fasta -gc_def 11 \
     -codonForFinalStop --- -codonForInternalStop NNN \
@@ -102,7 +103,7 @@ macse -prog exportAlignment -align results/aligned/${gene}_raw_NT.fasta -gc_def 
     -out_AA results/aligned/${gene}_AA.fasta
 ```
 
-This command was run for all 52 genes by `scripts/run_macse.sh`. Aligned genes were then concatenated into one alignment of all 52 genes (38,997 bp) and one alignment per gene category: core 9,516 bp, other photsynthetic 11,742 bp, control 17,739 bp. A NEXUS partition file recorded each gene's position. 
+These commands were run for all 52 genes by `scripts/run_macse.sh`. Aligned genes were then concatenated into one alignment of all 52 genes (38,997 bp) and one alignment per gene category: core 9,516 bp, other photsynthetic 11,742 bp, control 17,739 bp. A NEXUS partition file recorded each gene's position. 
 
 ```bash
 python3 scripts/cocatenate.py results/gene_status_all.csv results/aligned results/concat
@@ -112,21 +113,27 @@ python3 scripts/cocatenate.py results/gene_status_all.csv results/aligned result
 A maximum-likelihood phylogeny was inferred from the concatenated alignment with IQ-TREE v2.4.0 (Minh et al., 2020). Substition models were chosen by ModelFinder (Kalyaanamoorthy et al., 2017) and included 1,000 ultrafast bootstrap replicates (Hoang et al., 2018). The species tree was rooted on *Vitis vinifera*. 
 
 ```bash
+# -m MFP: ModelFinder picks the best model per partition
+# -B 1000: number of ultrafast bootstrap replicates
+# -o: outgroup used to root the tree
+# -T: number of CPU threads
 iqtree2 -s results/concat/all_genes.fasta \
         -p results/concat/all_genes.nex \
-        -m MFP -B 1000 \ #number of bootstraps to run
-        -o Vitis_vinifera \ #outgroup
-        -T 4 \ #number of threads
+        -m MFP -B 1000 \ 
+        -o Vitis_vinifera \ 
+        -T 4 \ 
         --prefix results/tree/all_genes #prefix of output file
 ```
 
 ## 6. RELAX 
-RELAX (Wertheim et al., 2015), implemented in HyPhy (Kosakovsky Pond et al., 2020), asks whether the strength of natrual selection has been *relaxed* or *intensified* for a set of branches (*test* set) relative to another set of branches (*relaxed* set), on a phylogenetic tree.
+RELAX (Wertheim et al., 2015), implemented in HyPhy, asks whether the strength of natural selection has been *relaxed* or *intensified* for a set of branches (*test* set) relative to another set of branches (*reference* set), on a phylogenetic tree.
+
+Branches of the species tree were labelled with label_tree.py. Every branch within the *Psittacanthus* clade, plus the stem branch leading to it, was labelled **Test**. The three autotrophic species, and the internal branch joining *Erythropalum* and *Scorodocarpus* were labelled **Reference**. All other branches were left unlabelled so they did not contribute to the test. 
 
 ```bash
 python3 scripts/label_tree.py results/tree/all_genes.treefile results/tree/labelled.nwk
 ```
-I ran this on each gene group alignment. RELAX is based on ω (dN/dS), the ratio of non-synonymous (protein-changing) to synonymous (silent) substitutions:
+I ran RELAX on each gene group alignment. RELAX is based on ω (dN/dS), the ratio of non-synonymous (protein-changing) to synonymous (silent) substitutions:
 
 - ω < 1 indicates purifying selection
 - ω ~ 1 neutral evolution
@@ -148,10 +155,10 @@ hyphy relax --alignment results/concat/${group}.fasta \
 python3 scripts/summarize_relax.py results/relax/relax_summary.csv \
         results/relax/Core.json results/relax/Other.json results/relax/Control.json
 ```
-Group tests were run using `scripts/run_relax.sh`. Per-gene tests (for the 6 core genes) were run using `scripts/relax/relax_on_core.sh`).
+Group tests were run using `scripts/run_relax.sh`. Per-gene tests (for the 6 core genes) were run using `scripts/relax_on_core.sh`, on each gene's alignment in `results/aligned`, and summarized with `scripts/summarize_relax.py`. See Run order for command. 
 
 # III. Results and Discussion
-The phylogeny recovered *Psittacanthus* as a clade with 100% bootstrap support, and with the same internal relationships as Morales-Saldana et al., (2025)(Figure 1). Only two nodes had weaker support: *Erythropalum* + *Scorodocarpus* (50%) and the placement of *Psittacanthus* among other Loranthaceae (77%). Neither affected RELAX, which depends on *Psittacanthus* forming a clade. 
+The phylogeny recovered *Psittacanthus* as a clade with 100% bootstrap support, and with the same internal relationships as Morales-Saldana et al., (2025)(Figure 1). Only two nodes had weaker support: *Erythropalum* + *Scorodocarpus* (50%) and the placement of *Psittacanthus* among other Loranthaceae (77%). Neither affects the **test** set, which depends only on *Psittacanthus* forming a clade. The weakly supported *Erythropalum* + *Scorodocarpus* node determines whether a short internal branch (0.001 substitutions per site) is included in the **reference** set.  
 
 ![Species phylogeny](figures/species_tree.png)
 
@@ -186,9 +193,11 @@ Exploratory per-gene tests indicated that the signal is shared across the core g
 
 \* For *psaB*, the rate of genetic change is determined by only 0.3% (2 codons) of its sequence; the other 99.7% of sites have identical ω for their **test** and **reference** sets. This k is therefore not interpretable. 
 
-Together, these results reject my null hypothesis (H0): selection intensity has shifted in *Psittacanthus*, an the shift is dependent on gene function. However, the directon of shift is opposite of my prediction. Relaxation is confined to the core photosystems genes rather than other photosynthetic genes. One possible explanation is that partial reliance on host-derived resources reduces the demand for a photosynthetic apparatus. This would parallel the loss of *ndh* in the *Psittacanthus* clade, but testing it would require broader sampling.
+Together, these results reject my null hypothesis (H0): selection intensity has shifted in *Psittacanthus*. The shift differs among gene categories, which supports H1, although I did not formally test whether k differs between categories. Interestingly, the shift is opposite to my prediction: relaxation is confined to the core photosystem genes rather than the other photosynthetic genes. This pattern is narrower than in other Santalales misltetoes. Using RELAX, Petersen et al., (2026) found relaxed selection on photosynthesis genes as a whole in *Viscum*, an obligate stem-parasitic mistletoe, and in the root parasite *Osyris*. In Orobanchaceae, Wicke et al., (2016) linked relaxed purifying selection across all plastid genes, rather than to the loss of photosynthesis. Since *Psittacanthus* is also an obligate parasite, broad relaxation might have been expected in my results. 
 
-**Limitations.** My **reference** set contains only three autotrophic lineages, two of which are from Santalales. *Psittacanthus* branches are also short. Both factors limit statistical power. The core group contains only six genes, and single-gene tests generally have low power. Gene presence and pseudogenization status relies on published annotations. 
+An explanation for why I might not have is that partial reliance on host-derived resources reduces the demand for a photosynthetic apparatus. This would parallel the loss of *ndh* in the *Psittacanthus* clade, although *ndh* loss has also occurred many times in autotrophic plants (Petersen et al., 2026). A statistical explanation is also possible: core genes have the lowest ω in the **reference** set (0.042), so a small absolute increase in ω would be considered a large relative change to RELAX. The other photoysynthetic genes also have k < 1 (0.95), so weaker relaxation in that group cannot be completely ruled out.
+
+**Limitations.** My **reference** set contains only three autotrophic lineages, two of which are from Santalales. *Psittacanthus* branches are also short. Both factors limit statistical power. The core group contains only six genes, and single-gene tests generally have low power. A non-significant result therefore does not necessarily show that selection is unchanged. Gene presence and pseudogenization status relies on published annotations. 
 
 **Future Directions.** Including all Loranthaceae in my **test** set would show whether relaxation is specific to *Psittacanthus* or shared across mistletoes. Branch-sites tests could also address whether some sites are under positive selection, an alternative this design does not test. 
 
@@ -230,22 +239,26 @@ Comp_Genomics/
 # References
 1. Carmona-Gallego I, Roldán-Palacio FJ, Murillo-Serna JS. 2026. Novelties in *Psittacanthus* (Loranthaceae) from Colombia: a new species and four new records for the Andean and Amazon Regions. *Plant Ecology and Evolution* 159:347–355.
 
-2. Edlund M, Anderson BM, Su HJ, Robison T, Caraballo-Ortiz MA, Der JP, Nickrent DL, Petersen G. Plastome evolution in Santalales involves relaxed selection prior to loss of ndh genes and major boundary shifts of the inverted repeat. *Ann Bot.* 135(3):515-530.
+2. Edlund M, Anderson BM, Su HJ, Robison T, Caraballo-Ortiz MA, Der JP, Nickrent DL, Petersen G. 2025. Plastome evolution in Santalales involves relaxed selection prior to loss of ndh genes and major boundary shifts of the inverted repeat. *Ann Bot.* 135(3):515-530.
    
-3. Gitte, P. 2026. Repeated loss of plastid NDH during evolution of land plants, *Ann Bot.* 137(1):25–46.
+3. Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS. 2018. UFBoot2: improving the ultrafast bootstrap approximation. *Molecular Biology and Evolution* 35:518–522.
+
+4. Kalyaanamoorthy S, Minh BQ, Wong TKF, von Haeseler A, Jermiin LS. 2017. ModelFinder: fast model selection for accurate phylogenetic estimates. *Nature Methods* 14:587–589.
+
+5. Kosakovsky Pond SL, Poon AFY, Velazquez R, et al. 2020. HyPhy 2.5: a customizable platform for evolutionary hypothesis testing using phylogenies. *Molecular Biology and Evolution* 37:295–299.
+
+6. Minh BQ, Schmidt HA, Chernomor O, et al. 2020. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. *Molecular Biology and Evolution* 37:1530–1534.
+
+7. Morales-Saldaña S, Barraza-Ochoa AI, Villafán E, Vásquez-Aguilar AA, Ramírez-Barahona S, Ibarra-Laclette E, Ornelas JF. 2025. Comparative plastomes of five *Psittacanthus* species: genome organization, structural features, and patterns of pseudogenization and gene loss. *AoB PLANTS* 17:plaf032.
+
+8. Nickrent DL. 2020. Parasitic angiosperms: how often and how many? *Taxon* 69:5–27.
    
-4. Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS. 2018. UFBoot2: improving the ultrafast bootstrap approximation. *Molecular Biology and Evolution* 35:518–522.
-
-5. Kalyaanamoorthy S, Minh BQ, Wong TKF, von Haeseler A, Jermiin LS. 2017. ModelFinder: fast model selection for accurate phylogenetic estimates. *Nature Methods* 14:587–589.
-
-6. Kosakovsky Pond SL, Poon AFY, Velazquez R, et al. 2020. HyPhy 2.5: a customizable platform for evolutionary hypothesis testing using phylogenies. *Molecular Biology and Evolution* 37:295–299.
-
-7. Minh BQ, Schmidt HA, Chernomor O, et al. 2020. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. *Molecular Biology and Evolution* 37:1530–1534.
-
-8. Morales-Saldaña S, Barraza-Ochoa AI, Villafán E, Vásquez-Aguilar AA, Ramírez-Barahona S, Ibarra-Laclette E, Ornelas JF. 2025. Comparative plastomes of five *Psittacanthus* species: genome organization, structural features, and patterns of pseudogenization and gene loss. *AoB PLANTS* 17:plaf032.
-
-9. Nickrent DL. 2020. Parasitic angiosperms: how often and how many? *Taxon* 69:5–27.
+9. Peterson G, Cuenca A, Seberg, O. 2015. Plastome evolution in hemiparasitic mistletoes. *Genome Biology and Evolution* 7(9):2520-2532.
     
-10. Ranwez V, Douzery EJP, Cambon C, Chantret N, Delsuc F. 2018. MACSE v2: toolkit for the alignment of coding sequences accounting for frameshifts and stop codons. *Molecular Biology and Evolution* 35:2582–2584.
+10. Petersen G. 2026. Repeated loss of plastid NDH during evolution of land plants. *Ann Bot* 137(1):25-46.
+    
+12. Ranwez V, Douzery EJP, Cambon C, Chantret N, Delsuc F. 2018. MACSE v2: toolkit for the alignment of coding sequences accounting for frameshifts and stop codons. *Molecular Biology and Evolution* 35:2582–2584.
+    
+13. Sayers EW, Cavanaugh M, Frisée L, Pruitt KD, 
 
-11. Wertheim JO, Murrell B, Smith MD, Kosakovsky Pond SL, Scheffler K. 2015. RELAX: detecting relaxed selection in a phylogenetic framework. *Molecular Biology and Evolution* 32:820–832.
+15. Wertheim JO, Murrell B, Smith MD, Kosakovsky Pond SL, Scheffler K. 2015. RELAX: detecting relaxed selection in a phylogenetic framework. *Molecular Biology and Evolution* 32:820–832.
